@@ -1,0 +1,129 @@
+# 07 — Atualizações do Google e busca sem clique
+
+Aprendizado sintetizado de @danielsocrates.seo, com foco em construir e auditar sites. As ideias foram parafraseadas; frases curtas entre aspas são apenas evidência pontual. Fonte principal: 412 publicações analisadas entre 21/11/2025 e 07/12/2026.
+
+## A ideia central
+
+SEO não morreu. Ele ganhou uma vertente nova: GEO. E a busca não morreu por causa da IA — ela mudou de lugar. Quem continua olhando só para o Google clássico vai achar que perdeu tráfego, quando na verdade só não foi atrás de onde ele foi parar.
+
+## A busca se espalhou
+
+Um estudo com mais de 1 milhão de pesquisas, citado por ele, mostra: 29% das buscas caíram, mas quase a mesma quantidade cresceu em outros termos. No total, o volume de busca ficou praticamente igual. A demanda só trocou de porta. Perde busca quem tem resposta rápida que a IA já entrega pronta, tipo “o que é” ou “sintoma de”. Mantém e cresce quem a pessoa precisa comparar antes de decidir: preço, melhor opção, vale a pena.
+
+Outros dados que ele cita:
+
+- Nos Estados Unidos, 68% das buscas terminaram sem um único clique entre janeiro e abril de 2026 (SparkToro).
+- 60% das pessoas nos EUA já leem o resumo de IA antes de clicar em qualquer link (Pew, fevereiro de 2026, mais de 5 mil adultos). 40% já usam chatbots como ChatGPT e Gemini para buscar informação — buscar virou o uso número 1 dessas ferramentas.
+- 1 em cada 5 pessoas já comprou algo por indicação da IA sem checar em nenhum outro lugar. E 59% visitam o site da marca depois que a IA cita ela.
+- 70% passaram a usar mais IA, mas só 17% usam menos o Google. Elas somaram mais um caminho de busca. YouTube e Reddit viraram buscadores por conta própria.
+- O tráfego que vem da busca com IA é bem menor que o do Google tradicional — e mesmo assim vale muito mais. O Washington Post percebeu que visitantes vindos da busca com IA viram assinantes de 4 a 5 vezes mais que os vindos da busca comum. A IA filtra a pessoa antes de mandar ela para o seu site: quem clica depois disso não está mais pesquisando, está quase decidido a comprar.
+
+Fontes: https://www.instagram.com/p/DaaknCYHDfA/ , https://www.instagram.com/p/DaDLefzDtvh/ e https://www.instagram.com/p/DZ9zKxwHPlJ/
+
+## O clique orgânico está morrendo — a menção não
+
+Ele mostra o próprio caso: 1,1 milhão de aparições do site na busca em 3 meses, 12,2 mil cliques, CTR de 1,1%. Ele não tirou o site do ar. Ele respondeu no lugar dele.
+
+Em três buscas de e-commerce no celular, em setembro de 2026: “o que é plataforma de e-commerce” voltou com definição, funções e tipos na própria tela; “Nuvemshop planos e preços” voltou com os valores dos planos na própria tela; “criar loja virtual grátis” voltou com tabela — plataforma, vantagem do plano grátis e limitação. Isso é o artigo comparativo que alguém escreveria para ganhar clique, produzido dentro da resposta.
+
+E quem é citado, vende: a Shopify reportou que as sessões vindas de IA cresceram 197% no trimestre e convertem cerca de duas vezes mais que a busca orgânica, ainda que a orgânica continue trazendo mais volume.
+
+Fonte: https://www.instagram.com/p/Dc5-1M6HEYK/
+
+## AI Overview e Modo IA
+
+O Google está testando tirar o Modo IA da busca. Na leitura dele, o motivo é dinheiro: o Modo IA dá menos dinheiro — o Google admitiu isso, segundo ele. O AI Overview consome o clique. Aparecer dentro do resumo pode valer mais que a primeira posição, dependendo da consulta.
+
+## Spam Update de junho de 2026
+
+Em 25 de junho de 2026, o Google soltou o Spam Update. Vale para o mundo todo e todos os idiomas, incluindo o Brasil. A atualização foi feita para punir sites que usam técnicas manipulativas para enganar o algoritmo: texto cheio de palavra-chave repetida, conteúdo copiado, página criada só para robô, link comprado em massa e avaliação falsa.
+
+O perigo é quando você nem sabe que está fazendo isso. Muita agência antiga ainda entrega esse tipo de tática prometendo resultado rápido, e o tiro sai pela culatra numa atualização dessas.
+
+O que fazer: acompanhe o tráfego nos próximos dias. Se cair de repente, é sinal de que algo bateu de frente com as regras. A correção existe, mas leva tempo: o Google precisa voltar a confiar no site aos poucos. Atualização do Google não é sorte nem azar. É consequência de como o site foi construído.
+
+Fonte: https://www.instagram.com/p/DaAo6Q0jgKf/
+
+## Spam Update de setembro de 2026 — a 4ª do ano
+
+Em 24 de setembro o Google soltou a 4ª atualização contra spam do ano. Vale para o mundo todo e a liberação leva até 2 semanas. Quem monitora o Google relatou a terceira onda de impacto entre 4 e 6 de outubro.
+
+Ele foi pesquisar quem caiu: sites com páginas repetidas feitas em massa por IA. Aquela página igual para cada bairro, telefone ou palavra.
+
+Não faça: mudar tudo no desespero, pagar “solução milagrosa”, ignorar e torcer.
+
+Faça:
+
+1. Espere a atualização terminar.
+2. Compare o antes e o depois no Search Console, página por página.
+3. Cace páginas repetidas que a IA escreveu e ninguém revisou.
+
+E tem um aviso: o Google reescreveu regras oficiais, o que costuma vir antes de uma mudança grande. O Google não confirmou. É um sinal, não um fato.
+
+Fonte: https://www.instagram.com/p/DeMXSkLHOAR/
+
+## Atualização de dezembro de 2026
+
+Em 30 de novembro de 2026, ele alertou: o Google avisou que vai mexer no ranking em dezembro. A recomendação recorrente para qualquer atualização é a mesma: não mudar tudo no desespero, medir no Search Console, limpar conteúdo repetido e sem revisão, e esperar a atualização terminar antes de concluir o que aconteceu.
+
+## Search generative AI: a caixinha
+
+Em Configurações do Search Console, numa seção nova chamada Search generative AI, são duas opções: incluir seu site nas AI Overviews e no AI Mode, ou excluir. Já vem incluído por padrão. Excluir não derruba o ranking — o Google diz que esse controle não é usado como sinal de posição no resto da busca. Você só some de onde o cliente pergunta hoje. Não é a mesma coisa que o Google-Extended, que cuida de treinamento de modelo e não tem efeito nas AI Overviews. E a caixinha vale só para os recursos de IA do Google; não afeta ChatGPT, Gemini, Claude ou Perplexity. Ainda está em liberação gradual.
+
+Fontes: https://www.instagram.com/p/DbnYWZgCoDO/ e https://www.instagram.com/p/DdEGbVHHBiB/
+
+## O relatório de IA generativa do Search Console
+
+O Search Console ganhou um relatório de IA generativa, dentro de Desempenho: ali aparecem as páginas que estão sendo puxadas para as respostas de IA do Google, tanto nas AI Overviews quanto no AI Mode. Antes disso, aparecer em resposta de IA era achismo. Você suspeitava, não media.
+
+E aqui está por que isso é boa notícia para quem é pequeno: o Google está recompensando conteúdo único, não conteúdo genérico feito em série só para ranquear. Conteúdo único é justamente o que você tem e a máquina não: sua experiência, sua expertise, seus estudos de caso, suas opiniões. A IA está deixando o conteúdo humano mais valioso, não menos. Má notícia só para quem está tentando enganar o sistema.
+
+Fonte: https://www.instagram.com/p/DdG0gXFFO0q/
+
+## O filtro Multimodal: quem te achou por foto
+
+O Google liberou o filtro Multimodal no Search Console: agora mostra quem achou seu site através de uma foto (Google Lens, Circule para Pesquisar). Detalhe honesto: ele não mostra qual imagem buscaram. Só quais das suas páginas ganharam clique. O cliente vê um produto, tira foto, joga no Lens e o Google mostra quem vende — sem digitar nada. Se a sua foto não está lá, esse cliente vai para o concorrente. O filtro está sendo liberado aos poucos.
+
+Fontes: https://www.instagram.com/p/DeO1hgFnK1P/ e https://www.instagram.com/reel/DeRTWz1PDeI/
+
+## Agentes de IA vão abrir o site no lugar do cliente
+
+A Meta lançou o Muse em 8 de setembro. Ele abre um navegador próprio, pesquisa, preenche formulário e compra com a sua aprovação. Por enquanto, só nos Estados Unidos. O navegador do agente lê a árvore de acessibilidade da página, não o visual. Título, botão, campo e rótulo precisam fazer sentido sem o design. E produto com dado estruturado vira atalho. SEO não é só ser encontrado por quem pesquisa. É ser entendido por quem compra no lugar dele.
+
+O Dots, da OpenAI, é um agente com computador próprio na nuvem, navegador próprio e acesso a mais de 4 mil apps. Trabalha 24 horas por dia, mesmo quando você fecha a conversa. Quando não tem tarefa, ele vasculha suas fontes conectadas procurando o que resolver. Duas coisas que quase ninguém comenta, segundo ele: se a sua URL nunca apareceu publicamente na web, o agente hesita antes de abrir; e bloquear robô no servidor deixou de resolver, porque o usuário pode liberar o próprio computador para o agente. Esconder texto na página para manipular a IA também parou de funcionar. Sobra o que sempre sustentou tudo: ter uma entidade clara e consistente na internet.
+
+Fontes: https://www.instagram.com/p/DdJQT1OnJBi/ e https://www.instagram.com/p/Dd6LZWEHKYN/
+
+## SEO virou gestão de risco e CAC
+
+Um caso real de uma empresa global: ela cortou 26% do investimento em Google. Mas os clientes qualificados caíram 39%, e cada oportunidade passou a custar 20% mais caro. Em um único ano. Não foi o corte de verba que causou isso. O custo por cliente já vinha subindo antes. O corte apenas escancarou um problema estrutural: a IA mudou a economia da busca. O AI Overview responde a pessoa no topo do Google, antes dela chegar no seu anúncio ou no seu site. O clique de alta intenção some antes de acontecer. Quando a presença orgânica enfraquece, o tráfego pago precisa compensar — você passa a comprar de volta, no leilão, os mesmos clientes que o orgânico te trazia de graça. O CAC dispara.
+
+Por isso SEO parou de ser assunto de tráfego e ranking. Virou gestão de risco. E a recomendação dele: pare de defender SEO com relatório de ranking e crescimento de tráfego. Mostre a relação entre a sua presença orgânica e o seu CAC ao longo do tempo. Essa é a única linguagem que aprova investimento.
+
+Fonte: https://www.instagram.com/p/DaqBv6cHOnu/
+
+## O que fazer quando o tráfego cai
+
+- Não mude tudo no desespero e não pague “solução milagrosa”.
+- Espere a atualização terminar.
+- Compare antes e depois no Search Console, página por página.
+- Cace páginas repetidas feitas em massa por IA e sem revisão.
+- Meça citação e share of voice, não só posição e sessões.
+- Mostre a relação entre presença orgânica e CAC.
+
+## O que NÃO fazer
+
+- Não use texto cheio de palavra-chave repetida, conteúdo copiado, página criada só para robô, link comprado em massa e avaliação falsa.
+- Não produza conteúdo em série sem nada próprio dentro, feito por máquina ou por gente.
+- Não avalie a busca com IA só pelo número de cliques — o tráfego é menor, mas muito mais qualificado.
+- Não ignore que a busca se espalhou: Google, Bing, ChatGPT, YouTube, Reddit, TikTok e Instagram são busca.
+
+## Checklist rápido deste tema
+
+- [ ] Search Console monitorado antes, durante e depois de cada atualização?
+- [ ] Páginas repetidas por IA revisadas e podadas?
+- [ ] Relatório de IA generativa do Search Console acompanhado?
+- [ ] Filtro Multimodal verificado (quem chega por foto)?
+- [ ] Configuração Search generative AI conferida (incluído por padrão)?
+- [ ] Site legível para agentes de IA (acessibilidade, Schema, HTML sem depender de JavaScript)?
+- [ ] CAC relacionado à presença orgânica, não só ranking?

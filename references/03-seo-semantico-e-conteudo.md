@@ -1,0 +1,168 @@
+# 03 — SEO semântico e conteúdo
+
+Aprendizado sintetizado de @danielsocrates.seo, com foco em construir e auditar sites. As ideias foram parafraseadas; frases curtas entre aspas são apenas evidência pontual. Fonte principal: 412 publicações analisadas entre 21/11/2025 e 07/12/2026.
+
+## A ideia central
+
+O Google não entende mais a internet como um conjunto de palavras. Ele entende como um mapa de entidades conectadas. SEO hoje não é mais sobre repetir palavras-chave. É sobre construir entidades e conexões entre elas — pessoa, produto, empresa.
+
+E a outra metade: o Google não ranqueia texto, ranqueia a resposta para uma intenção. Quando alguém busca “creatina”, ela não quer um artigo genérico. Ela quer uma resposta específica: quando tomar, como usar, se funciona. Isso é intenção de busca.
+
+## Intenção antes de palavra-chave
+
+Quem escreve baseado em palavra-chave disputa tráfego. Quem escreve baseado em intenção de busca constrói autoridade.
+
+O erro da maioria: criar um site e começar a escrever conteúdo no achismo, sobre o que acha importante. Mas o Google não posiciona o que você acha importante. Ele posiciona o que as pessoas estão procurando.
+
+Como descobrir, de graça:
+
+- **Autocomplete do Google:** digite o que você vende e olhe o que ele completa sozinho. Cada sugestão é uma intenção real.
+- **“As pessoas também perguntam”:** cada pergunta é uma página esperando para ser escrita.
+- **AnswerThePublic:** mostra as perguntas reais em volta do tema (como, quando, quanto, por que, qual).
+- **Google Trends (agora integrado ao Gemini):** quando o interesse começa a subir, quais variações as pessoas pesquisam, quais temas estão ganhando demanda. Publique antes do assunto explodir, não quando já está disputado.
+
+Fontes: https://www.instagram.com/reel/DXj2eB8jjQG/ , https://www.instagram.com/p/DaXsT_gDOVg/ e https://www.instagram.com/reel/DVlh6Hzjj7a/
+
+## Mapear a pergunta pelo tipo certo de conteúdo
+
+Não basta listar perguntas. Cada pergunta vira um ativo estratégico quando mapeada pelo tipo certo de conteúdo:
+
+- Como → Tutorial
+- Qual → Comparativo
+- Onde → Página local ou ferramenta
+- Por que → Conteúdo conceitual e autoridade
+
+Cada pergunta vira um ativo, cada ativo conversa com uma intenção específica, e o Google ama isso. Não é volume de conteúdo, é encaixe perfeito entre pergunta, formato e intenção.
+
+Fonte: https://www.instagram.com/reel/DXPdo_0EeE_/
+
+## Cluster: pilar, satélites e links internos
+
+Transforme as perguntas num cluster: um artigo pilar (guia completo), artigos satélites (um por intenção) e links internos ligando todos. É assim que o Google entende que você domina o assunto.
+
+O passo a passo que ele repete em vários posts:
+
+1. Digite o tema no Google e olhe o autocomplete.
+2. Jogue no AnswerThePublic para ter o mapa completo das perguntas do nicho.
+3. Escreva um artigo pilar e artigos específicos por intenção.
+4. Ligue as outras páginas do tema na página principal — centro e raio. Quanto mais o site se concentra num assunto, mais fácil fica para a máquina saber qual página responder.
+
+Uma página que responde inteira ganha de três que respondem pela metade. Se não existe, é ela que você escreve hoje.
+
+Fontes: https://www.instagram.com/p/DaXsT_gDOVg/ e https://www.instagram.com/p/DdqulqhHH2B/
+
+## O teste de 10 segundos antes de escrever
+
+No Google, digite o seu domínio, espaço, e a palavra entre aspas: `seusite.com.br "tênis de corrida para pé chato"`. O que volta são as suas páginas que o Google já ligou a esse termo. Você não começa do zero: já tem material dele sobre o seu tema.
+
+Depois:
+
+1. Abra o Search Console e veja para quais perguntas essas páginas já aparecem.
+2. Escolha uma página para ser a resposta daquela pergunta.
+3. Ponha a resposta inteira no primeiro parágrafo, logo abaixo do título: nome, o que faz, para quem e preço, na mesma frase. É esse pedaço que a IA recorta para citar.
+4. Ligue as outras páginas do tema nessa página.
+
+Fonte: https://www.instagram.com/p/DdqulqhHH2B/
+
+## Escrever para ser citado: o parágrafo que sobrevive sozinho
+
+A IA não cita a sua página, ela recorta um pedaço. Se o parágrafo diz “esse tratamento” ou “a nossa clínica”, o pedaço chega sem dono. Escreva assim: “O clareamento na Clínica X, em Fortaleza, leva duas sessões e custa a partir de R$ 800.” Esse trecho sobrevive sozinho em qualquer resposta.
+
+A regra geral: resposta direta no primeiro parágrafo, com nome, o que faz, para quem e preço na mesma frase. Depois, quebre a dúvida em perguntas menores e responda cada uma.
+
+O exemplo do dentista: quem digita “gengiva sangrando ao passar fio dental” não quer um post de Instagram, quer uma resposta. O caminho em 4 passos: uma pergunta, uma página; o título é a própria dúvida; responda na primeira frase, com o nome do consultório nela; quebre em perguntas menores; escreva o que só você vê na cadeira.
+
+Fontes: https://www.instagram.com/p/Dd84jAUFJ0I/ e https://www.instagram.com/p/Ddye3JPgA7d/
+
+## Não transforme cada pergunta em um artigo
+
+A tentação é transformar cada pergunta do AnswerThePublic em um artigo. Só que, no modo de IA, a pergunta do cliente é dividida em pedaços, e o Google procura um trecho para cada pedaço. Pegue uma pergunta, escreva os pedaços dela, abra a página que você já tem e confira se cada pedaço tem um parágrafo que responde sozinho, com medida, nome do produto e condição. Onde não tem, escreva um parágrafo. E coloque nele o que só a sua loja sabe. O Google não lê o seu artigo inteiro. Ele procura o parágrafo que responde a pergunta.
+
+Trinta artigos por mês para resolver o que cabia em um parágrafo é desperdício. Oito passos que ele resume para quem publica e continua invisível: defina a entidade antes da keyword, filtre as buscas pela proximidade com o que vende, agrupe em rede de tópicos em vez de páginas soltas, leia a SERP para achar a lacuna em vez de copiar o top 3, escreva em blocos que a IA consegue extrair — e depois de publicar: cobrir, podar e fortalecer.
+
+Fontes: https://www.instagram.com/reel/DeG9C0sPaaI/ e https://www.instagram.com/p/DclNLHblOWv/
+
+## Information gain: o que só você pode dizer
+
+Ele apresenta *information gain* como a estratégia que o Google estaria priorizando: conteúdo que acrescenta informação nova, que não está em todas as outras páginas sobre o mesmo tema.
+
+Na prática, isso se conecta a outro aprendizado recorrente: ele escreveu sobre assuntos que ninguém pesquisa — e o site cresceu 20 vezes. Cobrir ângulos que ninguém cobre pode gerar ganho informacional e autoridade temática, em vez de só disputar a palavra mais óbvia. E o Google contou o que um site mudou para dobrar o tráfego: 3 mudanças, e nenhuma era escrever mais. Reestruturar, limpar e melhorar o que já existe pode valer mais que produzir volume.
+
+## Keyword Gap: o mapa do concorrente
+
+Em vez de adivinhar o que escrever, descubra as palavras que já estão trazendo tráfego para o seu concorrente. Ferramentas como o Semrush permitem comparar o seu site com o de um concorrente e identificar as lacunas de palavras-chave: palavras que eles já ranqueiam, que geram tráfego, mas que você ainda não trabalha. Com filtro de dificuldade baixa, você encontra oportunidades reais.
+
+O passo a passo que ele repete: abra o Semrush, Lacunas nas palavras-chave, coloque o seu site e o do concorrente, filtre dificuldade de 1 a 30. Cada linha da tabela é uma oportunidade real de tráfego, com volume, dificuldade e posição do concorrente. O concorrente passou meses testando qual conteúdo o Google ranqueia. Você não precisa repetir esse trabalho. Os dados dele são o seu mapa.
+
+Outra forma gratuita: entre em pageaudit.com, cole o endereço do site do concorrente, deixe o campo de palavra-chave em branco, clique em Content, depois em Word Density, e selecione 3 Word (frases de 3 palavras). Ali aparecem as frases que mais se repetem nas páginas dele — o mapa do que ele considera importante.
+
+E para julgar se dá para passar na frente: busque cada palavra, anote os 10 primeiros sites, peça para o Claude abrir cada um e responder se tira a dúvida, se é completo, se está atualizado e se dá para fazer melhor. Se 3 ou mais dos 10 forem fracos, dá para passar na frente.
+
+Fontes: https://www.instagram.com/reel/DVlh6Hzjj7a/ , https://www.instagram.com/p/DaNsCroDni1/ e https://www.instagram.com/p/DeWjlX4lB8s/
+
+## Arquitetura semântica: H1, H2 e H3
+
+A maioria erra no SEO ao usar IA porque começa pelo texto. A base da arquitetura de SEO semântico é H1, H2 e H3. Sem estrutura, o Google não entende prioridade nem contexto. Com estrutura, ele começa a confiar.
+
+O erro que ele mostra comparando Samsung e Apple: H2 usado como filtro, heading vazio, hierarquia que não conta história. Para o robô, isso é um labirinto. E quando ele não entende, ele ignora. Antes de pensar em link e antes de pensar em conteúdo, existe um check-up básico que o Google espera ver em qualquer site — e a maioria ignora.
+
+Fontes: https://www.instagram.com/reel/DYDK2FsPBJ7/ e https://www.instagram.com/reel/DWynZ1sDtNE/
+
+## Silos semânticos
+
+O Google não escolhe sites por acaso. Ele prioriza estrutura, hierarquia e clareza temática. Silos semânticos são decisivos: não é sobre criar mais conteúdo, é sobre estruturar o que você já tem. Quando você conecta corretamente as páginas do site, ajuda o Google a entender qual conteúdo é o mais importante para cada palavra-chave. Isso fortalece as páginas estratégicas, melhora a navegação e pode aumentar as chances de aparecer nas buscas.
+
+Fonte: https://www.instagram.com/reel/DW9D9etjgW4/
+
+## 9 tipos de palavra-chave, 9 fases da jornada
+
+Nem toda palavra-chave serve para o mesmo objetivo. Existem 9 tipos, e cada um trabalha uma fase diferente da jornada: tem os que atraem, os que comparam e os que vendem. Usar o tipo errado é o que faz seu conteúdo ter visita e não ter cliente.
+
+Ele usa uma regex de exemplo para identificar intenção transacional em páginas — termos como comprar, onde comprar, preço, quanto custa, orçamento, contratar, agendar, perto de mim, em estoque, pronta entrega, frete, melhor, vs, comparação, avaliação, alternativa, oferta, desconto, cupom, garantia, original e oficial. A ideia é separar o que atrai do que vende, e medir cada um pelo objetivo certo.
+
+Fonte: https://www.instagram.com/p/Da7w8MFvR7I/
+
+## E-commerce: a página que mais vende não é a de produto
+
+AI Overviews já aparecem em 14% das buscas de compra (eram 2,1% quatro meses antes, segundo estudo citado). Comece por uma dúvida só: a que seu cliente mais faz antes de comprar. Uma página respondendo ela, com a pergunta no título, resposta direta logo embaixo, tabela comparativa em HTML e marcação FAQPage + Product.
+
+O caso do e-commerce: saiu de 2.500 para 79.873 visitas orgânicas em 22 meses. Começou pelo técnico (rastreabilidade, crawl liberado para bots de IA, Core Web Vitals, canônicas, Schema com rich result) e depois veio o semântico (topic clusters por intenção, mapeamento de entidades, entity salience, autoridade tópica, Schema de entidade ligando a marca ao Knowledge Graph). Depois a estratégia mudou, o que estava construído foi desfeito e, cinco meses depois, caiu para 18.855 visitas. SEO não é um projeto que acaba. É um ativo que se mantém — e ativo mal cuidado desvaloriza.
+
+Fontes: https://www.instagram.com/p/DbX50clCqyY/ e https://www.instagram.com/p/Da2fj1EHItB/
+
+## Conteúdo antigo: auditar antes de reescrever
+
+Muita gente acha que SEO é criar conteúdo novo o tempo todo. Não é. Às vezes, o maior ganho está em otimizar o que já está quase lá — ver striking distance no arquivo 01.
+
+O Claude pode auditar um artigo de cada vez, em 4 auditorias: voz da marca (seu conteúdo soa sempre como você?), comparação de cobertura (o que os concorrentes têm e você não?), atualização (o que envelheceu — estatísticas, ferramentas, “tendências atuais”?) e AEO / recuperabilidade por IA (ChatGPT e Google IA conseguem te citar?). O segredo não é fazer tudo de uma vez. É pegar uma auditoria e um artigo, rodar hoje, salvar como atalho e reutilizar no próximo. É assim que conteúdo velho vira tráfego novo.
+
+Fonte: https://www.instagram.com/p/DaK0TVilNY8/
+
+## O que fazer
+
+- Comece pela intenção, não pela palavra: autocomplete, People Also Ask, AnswerThePublic e Trends.
+- Uma pergunta, uma página — ou uma seção citável dentro da página certa.
+- Resposta direta no primeiro parágrafo, com nome, o que faz, para quem e preço na mesma frase.
+- Monte pilar + satélites + links internos, e revise o que já está quase ranqueando antes de criar conteúdo novo.
+- Use Keyword Gap para capturar tráfego que já existe, com dificuldade baixa.
+- Escreva em blocos extraíveis: definição, lista, tabela, número próprio, exemplo específico.
+
+## O que NÃO fazer
+
+- Não escrever no achismo, sobre o que você acha importante.
+- Não transformar cada pergunta em um artigo novo sem checar se ela cabe como seção citável.
+- Não despejar todas as perguntas num blog genérico que não ranqueia.
+- Não usar H2 como filtro nem deixar heading vazio.
+- Não medir conteúdo só por volume: 30 artigos por mês para resolver o que cabia em um parágrafo é desperdício.
+- Não escrever para robô: texto claro, direto e organizado é o que a máquina gosta — mas sem entidade, ela continua sem saber quem está por trás.
+
+## Checklist rápido deste tema
+
+- [ ] Cada página responde uma intenção clara, com a pergunta no título ou no H1?
+- [ ] A resposta está no primeiro parágrafo, com nome, o que faz, para quem e preço?
+- [ ] Pilar e satélites ligados por links internos, sem canibalização?
+- [ ] Headings contam uma história (H1 único, H2/H3 com hierarquia)?
+- [ ] Parágrafos citáveis, com nome da marca em vez de “a nossa” e “ela”?
+- [ ] FAQ com perguntas reais do cliente, com Schema FAQPage?
+- [ ] Conteúdo antigo auditado antes de reescrever?
+- [ ] Páginas de comparação (“melhor X para Y”, “vale a pena”, “X ou Z”) cobertas?
