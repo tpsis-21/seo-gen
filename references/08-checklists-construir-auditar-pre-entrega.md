@@ -80,7 +80,7 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] **Obrigatório.** Schema Organization / LocalBusiness emitido e validado no Rich Results Test.
 - [ ] Página Sobre com ligações reais: o que fundou, com quem trabalha, o que publicou.
 - [ ] Cadastros consistentes: Perfil da Empresa, Bing Places (importado do Google em 1 clique), Apple Business, Reclame Aqui, LinkedIn e Instagram profissional.
-- [ ] GPTBot e crawlers de IA liberados; HTML que não depende de JavaScript; sitemap e llms.txt.
+- [ ] GPTBot, OAI-SearchBot (busca do ChatGPT) e crawlers de IA liberados; HTML que não depende de JavaScript; sitemap e llms.txt — lembrando que a busca do Google ignora o llms.txt.
 - [ ] Botão de fonte preferencial do Google instalado.
 - [ ] Instagram com a opção de aparecer em resultados de busca ligada; primeiros 125 caracteres da legenda com o que o cliente digitaria.
 
@@ -115,6 +115,7 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 - [ ] Páginas “Rastreada, mas não indexada” listadas e decididas: manter, melhorar, consolidar ou remover.
 - [ ] Striking distance: páginas nas posições 4–15 (ou 11–20) com impressão alta e CTR baixo, listadas por prioridade.
 - [ ] Consultas com 4 palavras ou mais em que o site já aparece, filtradas por regex no Search Console.
+- [ ] Perguntas inteiras de 8 palavras ou mais: regex `^(\S+\s+){7,}\S+$` em Desempenho > Resultados da pesquisa, data em Últimos 16 meses, ordenado por impressões; começar pelas páginas entre o 8º e o 15º lugar, colocar a pergunta exata como subtítulo e respondê-la nas duas primeiras frases.
 - [ ] Bing Webmaster Tools > AI Performance: quais páginas a IA já cita, e o que elas têm que as outras não têm.
 - [ ] Analytics: tráfego por origem, incluindo chatgpt.com, Perplexity, Gemini e Bing.
 - [ ] Share of voice: rode as 10 perguntas do cliente numa IA e conte quantas vezes o negócio aparece.
@@ -210,7 +211,7 @@ Use este checklist antes de mandar o link do site para o cliente. Registre a not
 - Não copiar o texto do concorrente trocando só a cidade, nem redirecionar tudo para a home.
 - Não trocar URLs, apagar páginas e refazer títulos sem redirect num redesign.
 - Não tratar o site como vitrine de design e esquecer estrutura, headings e Schema.
-- Não bloquear GPTBot e crawlers de IA e depois reclamar que a IA não cita você.
+- Não bloquear GPTBot, OAI-SearchBot e crawlers de IA e depois reclamar que a IA não cita você.
 - Não esconder texto na página para manipular a IA.
 - Não medir SEO só por posição média e sessões — medir citação, share of voice por prompt e CAC.
 - Não criar arquivo especial para IA, nem picotar o texto, nem reescrever tudo só para robô.

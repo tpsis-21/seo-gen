@@ -80,6 +80,12 @@ E aqui está por que isso é boa notícia para quem é pequeno: o Google está r
 
 Fonte: https://www.instagram.com/p/DdG0gXFFO0q/
 
+## O Search Console passou a mostrar os cliques da IA
+
+Desde dezembro de 2026, o Search Console mostra os cliques que vêm da IA. Antes, aparecer em resposta de IA era achismo; com o relatório de IA generativa já dava para ver quais páginas eram puxadas, e agora dá para medir também quantos cliques esse tráfego traz. Na prática, é mais um relatório de Desempenho para acompanhar junto com impressões, cliques e posição média — e um motivo a mais para não avaliar o site só pelo clique orgânico clássico.
+
+Fonte: https://www.instagram.com/reel/Dgrz9SazRol/
+
 ## O filtro Multimodal: quem te achou por foto
 
 O Google liberou o filtro Multimodal no Search Console: agora mostra quem achou seu site através de uma foto (Google Lens, Circule para Pesquisar). Detalhe honesto: ele não mostra qual imagem buscaram. Só quais das suas páginas ganharam clique. O cliente vê um produto, tira foto, joga no Lens e o Google mostra quem vende — sem digitar nada. Se a sua foto não está lá, esse cliente vai para o concorrente. O filtro está sendo liberado aos poucos.

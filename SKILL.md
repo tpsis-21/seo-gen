@@ -80,7 +80,7 @@
 
 - Check the Knowledge Graph API to see whether Google already recognizes the brand as an entity.
 
-- Confirm that GPTBot and other AI crawlers can read the site and that the main content does not depend on JavaScript to appear.
+- Confirm that GPTBot, OAI-SearchBot (the ChatGPT search crawler) and other AI crawlers can read the site and that the main content does not depend on JavaScript to appear. Do not rely on llms.txt for Google Search: Google ignores that file.
 
 - Preserve URLs and titles and content in a redesign and map every redirect before you publish the new site.
 

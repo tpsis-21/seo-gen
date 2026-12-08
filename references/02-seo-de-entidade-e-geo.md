@@ -80,7 +80,7 @@ Fonte: https://www.instagram.com/p/Daq-ZkAPOf7/
 3. **Autoridade do autor** — bio com credenciais reais, Schema Person e a mesma identidade em todo lugar da web.
 4. **Prova e reputação** — avaliação em terceiro, menção na imprensa, case com resultado, rankings do setor. A IA confia no que os outros falam de você, não no que você fala de si.
 5. **Presença nas fontes** — Reddit, YouTube, Wikipedia, Wikidata, diretórios do nicho. É de lá que sai boa parte das citações.
-6. **Acesso técnico** — libere o GPTBot e os crawlers de IA, entregue HTML que não depende de JavaScript, arrume sitemap e llms.txt. Bloqueou o crawler, acabou a conversa.
+6. **Acesso técnico** — libere o GPTBot, o OAI-SearchBot (o robô da busca do ChatGPT) e os crawlers de IA, entregue HTML que não depende de JavaScript, arrume sitemap e llms.txt. Bloqueou o crawler, acabou a conversa. Ressalva, de 8 de dezembro de 2026: a busca do Google ignora o llms.txt — ele não é o que faz o Google enxergar o site; o que vale é robots liberado e sitemap enviado.
 7. **Cobertura de perguntas** — comparativo “X vs Y”, “melhores [categoria]”, preço e “quanto custa”. São os prompts que geram compra.
 8. **Rota de conversão** — a página citada precisa ter CTA e prova social no topo. Citação sem caminho de venda é vaidade.
 9. **Medição e ajuste** — acompanhe o tráfego vindo do chatgpt.com, meça share of voice por prompt e reteste os prompts-chave todo mês.
@@ -169,7 +169,7 @@ Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/D
 ## O que NÃO fazer
 
 - Não comprar menções ou links e chamar isso de GEO — ele alerta que estão vendendo GEO como novidade quando, em muitos casos, é só a velha compra de links com nova embalagem.
-- Não bloquear GPTBot e crawlers de IA e depois reclamar que a IA não cita você.
+- Não bloquear GPTBot, OAI-SearchBot e crawlers de IA e depois reclamar que a IA não cita você.
 - Não esconder texto na página para manipular a IA — segundo ele, isso parou de funcionar, com checagem antes de cada ação e monitoramento.
 - Não depender de uma única fonte de citação (Reddit, por exemplo): o conjunto de fontes muda rápido.
 - Não afirmar no próprio site que você é especialista e esperar que a máquina acredite sem corroboração externa.

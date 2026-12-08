@@ -84,7 +84,9 @@ O Search Console ganhou ainda uma Configuração com IA: você escreve em portug
 
 Outro filtro que ele ensina: consultas com 4 palavras ou mais em que você já aparece. Busca longa tem menos concorrência, é mais específica e muitas são perguntas — o tipo de busca que o Modo IA responde. No exemplo do vídeo: quase 5 mil impressões numa busca só, e o site em 7º.
 
-Fontes: https://www.instagram.com/reel/DYURNDAOeGE/ , https://www.instagram.com/p/DdBzs4gHMRK/ e https://www.instagram.com/reel/DeoolL0TDpK/
+Uma variação mais precisa, de 7 de dezembro de 2026: filtrar só as buscas de 8 palavras ou mais — que costumam ser perguntas inteiras do cliente — com a regex `^(\S+\s+){7,}\S+$` em Desempenho > Resultados da pesquisa, com a data em Últimos 16 meses (o máximo que o relatório mostra), ordenando por impressões. Procure a pergunta que aparece muito e quase ninguém clica, e comece pelas páginas entre o 8º e o 15º lugar: elas já estão na beira da primeira página. A correção é colocar essa pergunta, igualzinha, como subtítulo da página que já aparece, e respondê-la nas duas primeiras frases. No exemplo dele, a busca “auditoria seo técnica revelou problemas, por onde começo” apareceu 54 vezes em terceiro lugar e ninguém entrou.
+
+Fontes: https://www.instagram.com/reel/DYURNDAOeGE/ , https://www.instagram.com/p/DdBzs4gHMRK/ , https://www.instagram.com/reel/DeoolL0TDpK/ e https://www.instagram.com/reel/DgpfUW0P_D1/
 
 ## Poda de páginas: menos página, mais tráfego
 
@@ -155,6 +157,18 @@ Post de 13 de outubro de 2026, com 887 curtidas, que virou checklist de lançame
 Nada disso garante primeira posição. Mas sem isso, você nem entra na disputa.
 
 Fonte: https://www.instagram.com/p/Debu6ovFCnU/
+
+## Site novo: zero visita no primeiro mês
+
+Post de 8 de dezembro de 2026. Um site novo pode levar algumas semanas para ser notado — o próprio Google diz isso. Enquanto isso, a checagem é a lista de lançamento acima, com três pontos novos:
+
+1. **Libere o OAI-SearchBot no robots.txt** — é o robô da busca do ChatGPT. O GPTBot já estava na lista de crawlers de IA para liberar; o OAI-SearchBot é o que alimenta a busca, e bloquear ele tira o site das respostas do ChatGPT.
+2. **O Search Console passou a mostrar os cliques que vêm da IA** — desde dezembro de 2026, dá para medir esse tráfego no relatório, em vez de só suspeitar dele.
+3. **Não conte com o llms.txt para o Google** — a busca do Google ignora esse arquivo. Ele continua listado nos checklists de acesso de IA, mas não é ele que faz o Google enxergar o site; o que vale é robots liberado, sitemap enviado e HTML que não depende de JavaScript.
+
+Tem mudança que aparece em horas, e outras levam meses. Site pronto não é site visitado: depois da checagem, é dar tempo para ele.
+
+Fonte: https://www.instagram.com/reel/Dgrz9SazRol/
 
 ## Ferramentas de SEO técnico que ele usa
 
