@@ -23,6 +23,7 @@
 - Open Search Console first and read the Pages report and the Performance report and the crawl statistics.
 
 - Sort non indexed pages into three groups and name the group for each page before you propose a fix.
+- Export the crawled but not indexed URLs and categorise the list before you write new content and separate what is your error to fix from what Google is right to ignore and investigate machine generated patterns such as the same title republished by an AI robot.
 
 - List pages in striking distance and rank them by impressions and by low click rate before you touch any other content.
 
@@ -31,6 +32,9 @@
 - Ask the site the five questions a real customer would ask in ChatGPT and record every question it cannot answer from the site.
 
 - Count how many times the business appears when you run the ten most common customer questions in an AI assistant and record the result as share of voice for those prompts.
+- Audit where the business is absent from the places an AI reads beyond its own site and prioritise the sources of its niche and register and verify the business in ChatGPT when that surface applies and track its citations without treating registration or a connected catalogue as a guarantee of recommendation.
+- Check the keyword gap missing terms and the AI visibility missing questions where an AI cites the competitor and not the business and prioritise intent that can become a customer over simple questions an AI already answers at the top.
+- Answer the ten questions customers ask most on WhatsApp on the site itself with the answer in the first sentence and state what the business does not do so a review or complaint site does not become the source an AI quotes about the business.
 
 ## Build a site from zero
 
@@ -57,6 +61,7 @@
 - Add a comparison table in HTML on decision pages and add Product structured data when the page sells a product.
 
 - Publish no page that was generated in bulk by AI without human review and fact checking and a voice that matches the business.
+- Write with AI one section at a time from an outline of H1 and H2 and H3 and real Google questions and approve each section before the next and keep topical centrality and disambiguate terms with more than one meaning.
 
 - Assign every post to a real author with a bio and credentials and Person structured data and never invent a photo or a name or a diploma.
 
@@ -75,12 +80,17 @@
 - Check every author on the site and confirm the person is real and exists outside the site.
 
 - Fix inconsistent name and address and phone data across the site and the business profile and Bing Places and LinkedIn and Instagram.
+- Never build a neutral second site under the same owner to recommend the business and treat a second site as identity corroboration only when it is a real asset such as a book or a course or a person that third parties can confirm.
+- When a local offer runs, publish the same offer in its own section of the site and point the profile offer redemption link to that section and never to the home page and renew the offer before it expires.
 
 - Test what Google understands from the site text with the official Google tool and record every entity it recognizes.
 
 - Check the Knowledge Graph API to see whether Google already recognizes the brand as an entity.
 
 - Confirm that GPTBot, OAI-SearchBot (the ChatGPT search crawler) and other AI crawlers can read the site and that the main content does not depend on JavaScript to appear. Do not rely on llms.txt for Google Search: Google ignores that file.
+- Test an AI built or client rendered site by searching its page source for a real sentence and by reading the tested page in Search Console URL Inspection and require server rendered pages when a crawler sees a blank page because AI crawlers rarely wait for JavaScript.
+- Remove any footer block that lists cities or neighbourhoods to rank in each region because Google spam policy treats it as keyword stuffing and put the served regions in the business profile service areas instead and state where the business serves in one sentence on the site.
+- Compare the profile field by field with the first organic Maps competitor for service plus city and turn the gaps in category and description and posts and review replies into a prioritised plan without copying the competitor text or inventing services.
 
 - Preserve URLs and titles and content in a redesign and map every redirect before you publish the new site.
 

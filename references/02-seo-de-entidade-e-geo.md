@@ -146,6 +146,51 @@ A analogia dele: toda vez que uma plataforma cria um espaço novo, quem ocupa es
 
 Fonte: https://www.instagram.com/p/DaOTc_yFENZ/
 
+## Cadastro de empresa no ChatGPT
+
+Post de 8 de dezembro de 2026. O ChatGPT tem cadastro de business, comparável ao Perfil da Empresa do Google, gratuito. O passo a passo relatado:
+
+1. Entrar em chatgpt.com/business-hub e buscar o business; se não achar, criar.
+2. Escolher como o cliente compra e informar o site.
+3. Confirmar no DNS.
+4. Confirmar a identidade de quem cadastra — é isso que libera o painel e o selo azul; não pular.
+5. Se vende produto, conectar o catálogo para exibição no ChatGPT.
+6. Em poucos dias, o painel mostra quantas vezes o ChatGPT citou o site.
+
+Ressalvas dele: conectar o catálogo não garante recomendação, e o que dá para fazer muda conforme o país e o tipo de business. E ser citado é só o começo: o cliente só clica quando o site responde o que ele perguntou — o cadastro não substitui a página citável.
+
+Fonte: https://www.instagram.com/p/Dgr5rcGmMfB/
+
+## Os 30 lugares que o ChatGPT olha
+
+Post de 9 de dezembro de 2026. Num estudo da Yext com 6,8 milhões de citações em ChatGPT, Gemini e Perplexity citado por ele, o site da própria marca foi 44% do que foi citado e os cadastros e listas, 42% — ou seja, o site é menos da metade do que a IA lê sobre o business. A lista de 30 fontes que ele manda auditar: o próprio site; Perfil da Empresa no Google; avaliações do Google; página no Facebook; Instagram; TikTok; página da empresa no LinkedIn; canal no YouTube; Reclame Aqui; TripAdvisor; Apple Maps; Bing Places; Wikipédia; Reddit; fóruns do setor; Jusbrasil (advocacia); Doctoralia (saúde); GetNinjas (serviços); iFood (restaurante); Mercado Livre; Glassdoor; Indeed; B2B Stack; Capterra; sites de consulta de CNPJ; Guia Mais; notícias; revistas do setor; listas de “os melhores” escritas por outra pessoa; e podcasts em que o dono foi convidado.
+
+Ninguém está nos 30. O uso prático é de auditoria de lacuna: copiar a lista, pedir a uma IA que ache em quais o business não está, e priorizar os do nicho — não sair cadastrando tudo sem critério.
+
+Fonte: https://www.instagram.com/reel/DguYtmlz5-k/
+
+## Reclame Aqui: a fonte que pode responder pela empresa
+
+Post de 14 de dezembro de 2026. Nos dados citados por ele (Promptado, março de 2026), o reclameaqui.com.br foi o site mais citado nas respostas do ChatGPT sobre empresas brasileiras, aparecendo em 181 marcas; somando ChatGPT, Gemini, Copilot e outras IAs, também ficou em primeiro, em 183 de 204 marcas. Ou seja: se o site não responde o que o cliente pergunta, quem responde pela empresa pode ser uma reclamação.
+
+A brecha, num estudo da Omniscient Digital com mais de 23 mil citações de IA citado no mesmo post: nas perguntas sobre o que a marca faz, metade dos links era o site da própria marca. O fluxo prático:
+
+1. Anotar as 10 perguntas que mais chegam no WhatsApp (horário, convênio/forma de pagamento, preço, o que atende).
+2. Responder cada uma no site, com a resposta logo na primeira frase e sem texto de venda — só a informação.
+3. Declarar também o que a empresa não faz, indicando alternativa quando houver; isso passa confiança e evita a IA completar com fonte de terceiros.
+
+Vale para negócio local e também B2B: ele cita a Gartner (2026) de que 45% dos compradores de empresas já usaram IA numa compra recente. Isso reforça o item Reclame Aqui da lista dos 30 lugares: não basta estar cadastrado, é preciso que o site responda antes da reclamação.
+
+Fonte: https://www.instagram.com/reel/Dg7cLEuzwqw/
+
+## Segundo site: corroboração de identidade, não site “neutro”
+
+Post de 9 de dezembro de 2026. Como a IA confia mais no que terceiros dizem (no estudo da Yext acima, o site da marca foi só 44% das citações), há agência montando “site neutro” que recomenda a própria empresa. Na leitura dele, isso não funciona por dois motivos: dois sites do mesmo dono não confirmam um ao outro, só repetem; e no Brasil é publicidade disfarçada (CDC, art. 36).
+
+O segundo site que funciona é o de uma coisa nova e real do dono: a pessoa, o livro, o curso. O exemplo dele é o site do próprio livro, sustentado por registros de terceiros — ISBN, Amazon e Google Play, registro internacional de autor (ISNI) — e declarando que ele comanda a empresa. Cada fonte independente confirma quem ele é, e a empresa deixa de ser só uma empresa falando de si. Ele chama isso de corroboração de identidade: o ativo segundo precisa existir de verdade e ser confirmável fora do controle do dono.
+
+Fonte: https://www.instagram.com/reel/DgukMJpznBF/
+
 ## Redes sociais e Instagram como fonte da IA
 
 O ChatGPT não tem API do Instagram e não navega no seu feed. Mesmo assim ele cita perfil de Instagram todo dia. O caminho é indireto: o ChatGPT puxa do índice do Bing, e o Bing rastreia o seu post público como se fosse uma página de site. Se o post está indexado, ele vira candidato a ser citado. Se não está, você não existe para a IA.
@@ -165,6 +210,10 @@ Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/D
 - Cadastre-se no Bing Webmaster Tools e acompanhe o AI Performance; replique o padrão da página mais citada.
 - Instale o botão de fonte preferencial do Google e construa audiência que escolha você.
 - Meça share of voice: rode as 10 perguntas do cliente numa IA todo mês e conte quantas vezes você aparece.
+- Cadastre o business no ChatGPT (chatgpt.com/business-hub), confirme DNS e identidade, conecte o catálogo se vende produto e acompanhe as citações no painel — sem tratar cadastro ou catálogo como garantia de recomendação.
+- Audite a presença além do site: dos 30 lugares que a IA olha, em quais o business não está? Priorize os do nicho.
+- Responda no site as 10 perguntas que mais chegam no WhatsApp, com a resposta na primeira frase e declarando o que a empresa não faz — senão o Reclame Aqui (fonte mais citada do ChatGPT sobre empresas brasileiras nos dados citados) responde por você.
+- Se houver um segundo ativo real (livro, curso, pessoa), sustente-o com registros de terceiros e ligue-o explicitamente à empresa.
 
 ## O que NÃO fazer
 
@@ -173,6 +222,7 @@ Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/D
 - Não esconder texto na página para manipular a IA — segundo ele, isso parou de funcionar, com checagem antes de cada ação e monitoramento.
 - Não depender de uma única fonte de citação (Reddit, por exemplo): o conjunto de fontes muda rápido.
 - Não afirmar no próprio site que você é especialista e esperar que a máquina acredite sem corroboração externa.
+- Não montar “site neutro” do mesmo dono recomendando a própria empresa: não corrobora (só repete) e, no Brasil, é publicidade disfarçada (CDC, art. 36).
 
 ## Checklist rápido deste tema
 
@@ -184,3 +234,6 @@ Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/D
 - [ ] Botão de fonte preferencial instalado?
 - [ ] Busca interna do site tratada como vitrine, com páginas de produto claras e preço visível?
 - [ ] Share of voice medido nas 10 perguntas do cliente?
+- [ ] Business cadastrado e verificado no ChatGPT, com citações acompanhadas no painel?
+- [ ] Lacunas dos 30 lugares que a IA olha auditadas e priorizadas por nicho?
+- [ ] As 10 perguntas mais frequentes do WhatsApp respondidas no site (resposta na primeira frase, incluindo o que a empresa não faz), para o Reclame Aqui não ser a fonte que responde pela empresa?

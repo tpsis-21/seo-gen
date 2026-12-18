@@ -64,12 +64,15 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] Página Sobre dizendo quem está por trás do negócio.
 - [ ] Tag do Search Console e do Google Analytics instaladas.
 - [ ] **Obrigatório.** O Google consegue entrar e ler o site (teste em 10 segundos).
+- [ ] Código-fonte contém o texto principal (Ctrl+F numa frase própria) — site que só monta o texto no navegador chega em branco para ChatGPT/Claude; página pronta no servidor.
+- [ ] Âncoras internas com o nome do serviço, nunca "clique aqui"; Schema LocalBusiness com `sameAs` para os perfis oficiais.
 
 ### A3. Conteúdo citável desde o dia 1
 
 - [ ] **Obrigatório.** Resposta direta no primeiro parágrafo, com nome, o que faz, para quem e preço na mesma frase.
 - [ ] Pergunta no título; resposta nas duas primeiras linhas; cada pergunta parecida vira tópico; cada dúvida diferente vira página própria.
 - [ ] FAQ com perguntas reais do cliente, com Schema FAQPage em JSON-LD validado.
+- [ ] As 10 perguntas que mais chegam no WhatsApp respondidas no site, resposta na primeira frase e declarando o que a empresa não faz (para o Reclame Aqui não responder pela empresa na IA)?
 - [ ] Tabela comparativa em HTML nas páginas de decisão (“melhor X para Y”, “vale a pena”, “X ou Z”).
 - [ ] Preço ou faixa de preço visível — “entre em contato para saber o valor” não dá nada para a IA recomendar.
 - [ ] CTA e prova social no topo da página citada.
@@ -80,6 +83,7 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] **Obrigatório.** Schema Organization / LocalBusiness emitido e validado no Rich Results Test.
 - [ ] Página Sobre com ligações reais: o que fundou, com quem trabalha, o que publicou.
 - [ ] Cadastros consistentes: Perfil da Empresa, Bing Places (importado do Google em 1 clique), Apple Business, Reclame Aqui, LinkedIn e Instagram profissional.
+- [ ] Business cadastrado no ChatGPT (chatgpt.com/business-hub), com DNS e identidade confirmados; catálogo conectado se vende produto, sem esperar garantia de recomendação.
 - [ ] GPTBot, OAI-SearchBot (busca do ChatGPT) e crawlers de IA liberados; HTML que não depende de JavaScript; sitemap e llms.txt — lembrando que a busca do Google ignora o llms.txt.
 - [ ] Botão de fonte preferencial do Google instalado.
 - [ ] Instagram com a opção de aparecer em resultados de busca ligada; primeiros 125 caracteres da legenda com o que o cliente digitaria.
@@ -92,6 +96,8 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] Cada serviço com descrição de 300–500 caracteres (cidade, bairros, serviço, problema que resolve).
 - [ ] Fotos com geotag e metadados (GeoImgr).
 - [ ] WhatsApp ativado na busca, se disponível; telefone atendido.
+- [ ] Áreas de cobertura cadastradas no Perfil (até 20); nenhuma lista de cidades/bairros no rodapé do site.
+- [ ] Se houver promoção: oferta no Perfil espelhada numa seção própria do site, link de resgate para essa seção (não para a home), datas acompanhadas; setor regulamentado sem falar do produto no post.
 
 ### A6. Antes de publicar
 
@@ -112,10 +118,11 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 
 - [ ] Search Console: estatísticas de rastreamento, relatório de Páginas, Desempenho.
 - [ ] Relatório de indexação classificado em 3 grupos: bloqueio (robots/noindex/401/403), canonical confuso, qualidade/disponibilidade.
-- [ ] Páginas “Rastreada, mas não indexada” listadas e decididas: manter, melhorar, consolidar ou remover.
+- [ ] Páginas “Rastreada, mas não indexada” exportadas (até 1.000 URLs) e categorizadas — RSS, paginação, UTM, duplicata, caminho malformado, página real — separando “erro meu, vale corrigir” de “o Google está certo, ignore”, com padrões gerados por máquina (ex.: mesmo título republicado por robô de IA) investigados; decisão por página: manter, melhorar, consolidar ou remover.
 - [ ] Striking distance: páginas nas posições 4–15 (ou 11–20) com impressão alta e CTR baixo, listadas por prioridade.
 - [ ] Consultas com 4 palavras ou mais em que o site já aparece, filtradas por regex no Search Console.
 - [ ] Perguntas inteiras de 8 palavras ou mais: regex `^(\S+\s+){7,}\S+$` em Desempenho > Resultados da pesquisa, data em Últimos 16 meses, ordenado por impressões; começar pelas páginas entre o 8º e o 15º lugar, colocar a pergunta exata como subtítulo e respondê-la nas duas primeiras frases.
+- [ ] Buscas de 5 palavras ou mais e perguntas da exportação de Desempenho agrupadas por resposta (impressões, posição média, página atual, sem inventar fora do arquivo); perguntas que a página atual não responde viram seção própria com resposta na primeira linha.
 - [ ] Bing Webmaster Tools > AI Performance: quais páginas a IA já cita, e o que elas têm que as outras não têm.
 - [ ] Analytics: tráfego por origem, incluindo chatgpt.com, Perplexity, Gemini e Bing.
 - [ ] Share of voice: rode as 10 perguntas do cliente numa IA e conte quantas vezes o negócio aparece.
@@ -130,12 +137,14 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 - [ ] Schema validado; FAQPage, Product e Organization/LocalBusiness onde fizer sentido.
 - [ ] Páginas repetidas fundidas; redirects para a página certa, nunca tudo para a home.
 - [ ] Redesign: URLs, títulos e conteúdo preservados; redirects mapeados antes de publicar.
+- [ ] Site refeito com IA conferido: código-fonte com o texto principal e Inspeção de URL ("Ver página testada") mostrando o conteúdo; se o robô vê folha em branco, renderização no servidor.
+- [ ] Rodapé sem lista de cidades/bairros (spam de excesso de palavras-chave); regiões nas áreas de cobertura do Perfil.
 
 ### B3. Conteúdo: otimizar antes de criar
 
 - [ ] Páginas em striking distance otimizadas antes de criar conteúdo novo.
 - [ ] Conteúdo antigo auditado com o Claude (voz da marca, cobertura vs. concorrente, atualização, recuperabilidade por IA).
-- [ ] Keyword Gap: palavras que o concorrente ranqueia e você não, com dificuldade de 1 a 30.
+- [ ] Keyword Gap: palavras que o concorrente ranqueia e você não (aba Ausentes, dificuldade na faixa fácil, 1 a 29/30), priorizando intenção de quem pode virar cliente; e AI Visibility Missing: perguntas em que a IA cita o concorrente e não você.
 - [ ] Cada página responde uma intenção inteira; parágrafos citáveis com nome da marca em vez de “a nossa” e “ela”.
 - [ ] Comparativos e páginas de preço cobertos (“melhor X para Y”, “vale a pena”, “quanto custa”).
 
@@ -146,14 +155,19 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 - [ ] Dados inconsistentes entre site, Perfil da Empresa, Bing Places, LinkedIn e Instagram corrigidos.
 - [ ] Autor de cada post verificado: pessoa real, bio, credenciais, Schema Person.
 - [ ] Presença nas fontes que a IA lê: Reddit, YouTube, Wikipedia, Wikidata, diretórios do nicho.
-- [ ] Botão de fonte preferencial instalado; Search generative AI conferido (incluído por padrão).
+- [ ] Lacunas dos 30 lugares que o ChatGPT olha auditadas (site é 44% das citações e cadastros/listas 42%, no estudo da Yext citado); priorizar as fontes do nicho, não cadastrar tudo sem critério.
+- [ ] Business verificado no ChatGPT e citações acompanhadas no painel; nenhum “site neutro” do mesmo dono recomendando a própria empresa.
+- [ ] Botão de fonte preferencial instalado; Search generative AI conferido (incluído por padrão, vale para AI Overviews, AI Mode e Discover, mudança em 1–2 dias — conferir mesmo assim, equipe/agência pode ter mexido).
+- [ ] Reclame Aqui auditado como fonte da IA e as 10 perguntas do WhatsApp respondidas no site (primeira frase, incluindo o que não faz)?
 
 ### B5. Local na auditoria
 
 - [ ] Serviços com descrição vazia preenchidos (300–500 caracteres, com termo real de Desempenho).
 - [ ] Avaliações: alguma sumiu? Registrar no fórum oficial se for bug do Google; corrigir os 3 erros de pedido se for culpa do dono.
 - [ ] Categoria principal revisada; horário conferido (estar aberto na hora da busca é o 5º fator).
-- [ ] Fotos com geotag; posts e ofertas com constância; avaliações recentes respondidas.
+- [ ] Fotos com geotag; posts e ofertas com constância; oferta ativa espelhada no site com link de resgate para a seção da promoção e validade acompanhada; avaliações recentes respondidas.
+- [ ] Raio-x do concorrente nº 1 orgânico do Maps (categoria, nota/avaliações e respostas, fotos, serviços, descrição, horários, postagens) com plano priorizado das lacunas — sem copiar texto nem inventar serviço.
+- [ ] Áreas de cobertura no Perfil (até 20) e nenhuma lista de cidades no rodapé do site.
 
 ---
 
@@ -205,6 +219,7 @@ Use este checklist antes de mandar o link do site para o cliente. Registre a not
 ## O que NÃO fazer — lista única para os 3 cenários
 
 - Não criar páginas repetidas em massa por IA, uma por bairro, telefone ou palavra, sem revisão.
+- Não listar cidades/bairros no rodapé do site — excesso de palavras-chave na política de spam; área de cobertura é no Perfil.
 - Não inventar especialista: foto, nome ou diploma falso de autor.
 - Não comprar menções ou links e chamar isso de GEO.
 - Não pedir avaliação só para cliente satisfeito, nem ditar o texto, nem pagar por avaliação.
@@ -216,6 +231,8 @@ Use este checklist antes de mandar o link do site para o cliente. Registre a not
 - Não medir SEO só por posição média e sessões — medir citação, share of voice por prompt e CAC.
 - Não criar arquivo especial para IA, nem picotar o texto, nem reescrever tudo só para robô.
 - Não soltar centenas de páginas com IA esperando alguma ranquear.
+- Não montar “site neutro” do mesmo dono para recomendar a própria empresa: não corrobora e, no Brasil, é publicidade disfarçada (CDC, art. 36). Segundo site só de ativo real e confirmável por terceiros (livro, curso, pessoa).
+- Não escrever conteúdo novo antes de limpar o que o Google já recusou indexar, nem deixar automação republicando página que já existe.
 
 ## Referências de contagem do autor
 

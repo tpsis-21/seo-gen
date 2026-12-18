@@ -23,6 +23,14 @@ Como descobrir, de graça:
 
 Fontes: https://www.instagram.com/reel/DXj2eB8jjQG/ , https://www.instagram.com/p/DaXsT_gDOVg/ e https://www.instagram.com/reel/DVlh6Hzjj7a/
 
+### Google Trends por ramo: termo em alta e onde buscam
+
+Post de 10 de dezembro de 2026, com uma loja de perfumes como exemplo. O fluxo que ele testa: no Trends, abrir Todas as categorias e digitar o ramo (no caso, Perfumes e fragrâncias); ver o que mais se buscou e o que está caindo ou subindo (perfume árabe, +30%, enquanto os termos genéricos caíam); clicar no termo em alta e ver onde mais buscam (Mato Grosso do Sul liderava); e abrir as buscas em alta relacionadas (uma variação específica, +700%).
+
+A tradução para SEO: o termo exato que o cliente digita e que está subindo vira página na loja, com esse nome; a região que lidera vira alvo de anúncio. E o cuidado de leitura: o Trends mede interesse numa escala de 0 a 100 — não é número de buscas. Percentual de alta sem volume não é demanda comprovada; é sinal para investigar e, se fizer sentido, publicar antes de o assunto ficar disputado.
+
+Fonte: https://www.instagram.com/reel/Dgw9jfmzY_y/
+
 ## Mapear a pergunta pelo tipo certo de conteúdo
 
 Não basta listar perguntas. Cada pergunta vira um ativo estratégico quando mapeada pelo tipo certo de conteúdo:
@@ -94,6 +102,12 @@ Em vez de adivinhar o que escrever, descubra as palavras que já estão trazendo
 
 O passo a passo que ele repete: abra o Semrush, Lacunas nas palavras-chave, coloque o seu site e o do concorrente, filtre dificuldade de 1 a 30. Cada linha da tabela é uma oportunidade real de tráfego, com volume, dificuldade e posição do concorrente. O concorrente passou meses testando qual conteúdo o Google ranqueia. Você não precisa repetir esse trabalho. Os dados dele são o seu mapa.
 
+Post de 13 de dezembro de 2026 detalha o filtro: na ferramenta de Lacunas nas palavras-chave do Semrush, colocar o seu site e o do concorrente, filtrar a dificuldade (KD) na faixa fácil (ele usa 1 a 29 nesse post) e abrir a aba Ausentes — as buscas que o concorrente tem e você não. A escolha da oportunidade não é só volume e dificuldade: priorize a busca de quem pode virar cliente (intenção perto da compra/prova/contratação) e desconfie da dúvida simples que a IA já responde no topo, onde quase ninguém clica. No exemplo dele, o concorrente estava só na posição 81 numa busca de 90,5 mil/mês com dificuldade 24 — lacuna fácil de atacar.
+
+O mesmo raciocínio vale para a IA: no AI Visibility do Semrush, a aba Missing mostra as perguntas em que a IA (ChatGPT, visão geral do Google) cita o concorrente e não você. Keyword Gap acha a lacuna no Google; AI Visibility Missing acha a lacuna na resposta da IA.
+
+Fonte: https://www.instagram.com/reel/Dg5huAJT2fC/
+
 Outra forma gratuita: entre em pageaudit.com, cole o endereço do site do concorrente, deixe o campo de palavra-chave em branco, clique em Content, depois em Word Density, e selecione 3 Word (frases de 3 palavras). Ali aparecem as frases que mais se repetem nas páginas dele — o mapa do que ele considera importante.
 
 E para julgar se dá para passar na frente: busque cada palavra, anote os 10 primeiros sites, peça para o Claude abrir cada um e responder se tira a dúvida, se é completo, se está atualizado e se dá para fazer melhor. Se 3 ou mais dos 10 forem fracos, dá para passar na frente.
@@ -144,7 +158,7 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 - Uma pergunta, uma página — ou uma seção citável dentro da página certa.
 - Resposta direta no primeiro parágrafo, com nome, o que faz, para quem e preço na mesma frase.
 - Monte pilar + satélites + links internos, e revise o que já está quase ranqueando antes de criar conteúdo novo.
-- Use Keyword Gap para capturar tráfego que já existe, com dificuldade baixa.
+- Use Keyword Gap para capturar tráfego que já existe, com dificuldade baixa: aba Ausentes, KD na faixa fácil, priorizando intenção de quem pode virar cliente; e confira o AI Visibility Missing para as perguntas em que a IA cita o concorrente e não você.
 - Escreva em blocos extraíveis: definição, lista, tabela, número próprio, exemplo específico.
 
 ## O que NÃO fazer
@@ -164,5 +178,6 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 - [ ] Headings contam uma história (H1 único, H2/H3 com hierarquia)?
 - [ ] Parágrafos citáveis, com nome da marca em vez de “a nossa” e “ela”?
 - [ ] FAQ com perguntas reais do cliente, com Schema FAQPage?
+- [ ] Lacunas conferidas dos dois lados: Keyword Gap (aba Ausentes, KD fácil) e AI Visibility Missing (perguntas em que a IA cita o concorrente)?
 - [ ] Conteúdo antigo auditado antes de reescrever?
 - [ ] Páginas de comparação (“melhor X para Y”, “vale a pena”, “X ou Z”) cobertas?

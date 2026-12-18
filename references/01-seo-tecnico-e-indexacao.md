@@ -46,6 +46,20 @@ Regra de ouro dele: nem todo status é erro. Página alternada com canonical cor
 
 Fonte: https://www.instagram.com/p/DafVH4tv8ws/
 
+## “Rastreada, mas não indexada”: exportar e categorizar antes de escrever mais
+
+Post de 10 de dezembro de 2026. Num site testado, o Google leu 1.177 páginas e não indexou — e o diagnóstico veio de classificar a lista, não de produzir conteúdo novo. O fluxo:
+
+1. No Search Console, abra Páginas e depois “Rastreada, mas não indexada no momento”.
+2. Exporte as URLs (a exportação traz até 1.000).
+3. Peça a uma IA para separar cada URL em categorias: duplicatas com UTM ou rastreamento, feeds RSS, paginação, caminhos malformados ou com erro de digitação, duplicatas com sufixo ou barra no final, parâmetros de referência externa, arquivos robots/sitemap e URLs limpas de páginas reais.
+4. Exija a entrega em quatro partes: tabela de categoria / quantidade / % do total; um parágrafo por categoria dizendo a causa e se é problema real; a divisão entre “erro meu, vale corrigir” e “o Google está tratando certo, ignore”; e as URLs de páginas reais que valem investigar.
+5. Peça ainda que aponte padrões gerados por máquina — sufixos repetidos, barras duplicadas, o mesmo erro em muitas páginas — e a causa provável.
+
+No caso relatado, 338 URLs eram feeds RSS e 124 eram paginação: isso o Google acerta em ignorar. O problema real eram páginas com o mesmo título publicado até 14 vezes por um robô de IA que não conferia se o post já existia. Página repetida não sobe: divide a força das outras. Antes de escrever mais conteúdo, limpe o que o Google já recusou — e confira se alguma automação está republicando o que já existe.
+
+Fonte: https://www.instagram.com/p/DgxDSmKGD5R/
+
 ## O Google não acha tudo sozinho
 
 O Google não acha todas as páginas do site sozinho. Existe um arquivo gratuito que entrega o mapa completo para ele: o sitemap. Um caso citado: o Google leu 1.177 páginas de um site e não indexou nenhuma.
@@ -195,13 +209,29 @@ Ele testou o ChatGPT Sites: o site ficou pronto em 10 minutos, gera, hospeda e p
 
 Fonte: https://www.instagram.com/p/DcQoeIaFCL8/
 
+## Site feito com IA que o robô lê em branco (caso Lovable)
+
+Post de 16 de dezembro de 2026. Um dono refez o site inteiro numa ferramenta de IA que monta site conversando (Lovable) e os contatos caíram de 30–50 por mês para zero; ao voltar o site antigo, os contatos voltaram. A explicação relatada: para os robôs, só a página inicial chegava pronta — as demais chegavam como folha em branco, porque o texto só era montado na tela de quem visita. O Google até espera o JavaScript montar a página, mas numa fila; ChatGPT e Claude quase nunca esperam (testes de 2026 citados por ele, Search Engine Land e Tygart Media). Isso reforça, com caso e diagnóstico, a regra já registrada de entregar HTML que não depende de JavaScript.
+
+Diagnóstico em 2 passos: (1) no computador, abrir o site, exibir o código-fonte da página e procurar uma frase própria (Ctrl+F) — se não achar, há robô lendo folha em branco; (2) no Search Console, Inspeção de URL, testar o URL publicado e abrir "Ver página testada" para ver o que o Google viu. Correção: pedir a página pronta no servidor (renderização no servidor), como o próprio Google recomenda. Ressalva de plataforma: segundo ele, desde 13 de maio de 2026 site novo no Lovable já sai pronto do servidor e os antigos mandam uma cópia pronta aos robôs verificados — quem está fora dessa lista ainda vê pouco, então conferir caso a caso em vez de presumir.
+
+Fonte: https://www.instagram.com/reel/DhAbY2Yz-vY/
+
+## As 10 coisas técnicas (reel de 17 de dezembro de 2026)
+
+A lista repete o básico já registrado (robots.txt sem fechar o site inteiro, noindex esquecido no CMS, renderização no servidor, canonical nas páginas parecidas, 301 do endereço antigo direto para o novo, mesmo nome do business em todo lugar, Bing AI Performance). Dois detalhes acionáveis que ainda não estavam escritos assim: link interno com âncora que diz o nome do serviço, nunca "clique aqui"; e Schema LocalBusiness com `sameAs` ligando o site aos perfis oficiais. E página que não existe mais responde 404 de verdade, nunca uma página vazia.
+
+Fonte: https://www.instagram.com/reel/DhDR8H5ve9z/
+
 ## O que fazer
 
 - Comece toda auditoria pelo básico: title, meta description, H1, hierarquia de headings, canonical, robots e sitemap.
-- Leia o Search Console antes de criar conteúdo novo: rastreamento, indexação, striking distance e consultas com impressão alta e CTR baixo.
+- Leia o Search Console antes de criar conteúdo novo: rastreamento, indexação, striking distance e consultas com impressão alta e CTR baixo. Exporte as URLs de “Rastreada, mas não indexada”, categorize a lista e separe “erro meu, vale corrigir” de “o Google está tratando certo, ignore” antes de produzir página nova.
 - Consolide páginas repetidas e redirecione para a página certa, nunca tudo para a home.
 - Em redesign, preserve URLs, títulos e conteúdo; mapeie redirects antes de publicar.
 - Priorize erros por impacto em páginas que trazem cliente, não por quantidade.
+- Em site feito com IA ou que monta o texto só no navegador, teste o código-fonte (Ctrl+F numa frase própria) e a Inspeção de URL do Search Console ("Ver página testada"); se o robô vê folha em branco, exija a página pronta no servidor.
+- Link interno com âncora descritiva (nome do serviço), nunca "clique aqui"; Schema LocalBusiness com `sameAs` para os perfis oficiais.
 
 ## O que NÃO fazer
 
@@ -219,9 +249,11 @@ Fonte: https://www.instagram.com/p/DcQoeIaFCL8/
 - [ ] Canonical alinhado com links internos, redirects e sitemap?
 - [ ] Title, description e H1 únicos e corretos em cada página?
 - [ ] Schema validado no Rich Results Test?
-- [ ] Páginas “rastreada, mas não indexada” revisadas e decididas (manter, melhorar, consolidar ou remover)?
+- [ ] Páginas “rastreada, mas não indexada” exportadas, categorizadas (RSS, paginação, UTM, duplicata, página real) e decididas (manter, melhorar, consolidar ou remover), com padrões gerados por máquina investigados?
 - [ ] Páginas em striking distance (posições 4–15) otimizadas antes de criar conteúdo novo?
 - [ ] Redirects mapeados antes de qualquer redesign ou troca de URL?
+- [ ] Código-fonte contém o texto principal (não é folha em branco para o robô) e a Inspeção de URL confirma o que o Google viu?
+- [ ] Âncoras internas descritivas e `sameAs` ligando o Schema aos perfis oficiais?
 - [ ] Search Console e Analytics instalados e monitorados?
 
 O checklist completo, com os 3 cenários (construir, auditar, pré-entrega), está no arquivo 08.

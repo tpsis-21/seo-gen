@@ -69,6 +69,19 @@ Um dos poucos prompts transcritos na legenda, em 29 de abril de 2026, em duas pa
 
 Fonte: https://www.instagram.com/reel/DXtbOx0F_pQ/
 
+## Prompt de redação seção por seção
+
+Post de 13 de dezembro de 2026. O princípio já estava nesta skill (nunca pedir o artigo inteiro de uma vez); o post detalha o prompt de redação que ele atribui às agências:
+
+1. Colar o prompt numa IA e trocar o espaço reservado pela outline do artigo: H1, H2, H3 e as perguntas reais do Google.
+2. A IA escreve só a primeira seção (o H2 com seus H3) e pergunta se pode continuar; aprovar seção a seção até o fim.
+
+Regras que o prompt impõe à IA, resumidas: distribuir os termos relacionados ao longo dos H3, sem concentrar tudo num parágrafo; manter a centralidade tópica (cada parágrafo reforça o tema da seção, sem desvio); desambiguar termos com mais de um significado, deixando o contexto claro; não usar travessão; parar ao fim de cada seção e aguardar confirmação; manter tom e profundidade consistentes entre as seções.
+
+Por que funciona, na leitura dele: pedir tudo de uma vez mistura intenções de busca e dilui o tema; seção por seção, cada parte fica presa no assunto dela. Estrutura antes de volume de texto.
+
+Fonte: https://www.instagram.com/p/Dg5GlkRJXTy/
+
 ## Comandos do ChatGPT que trazem cliente, não texto bonito
 
 A maioria usa o ChatGPT como máquina de escrever. Pede o post, pede o e-mail, acabou. Só que ele não foi feito para escrever no seu lugar. Foi feito para ler o que você não tem tempo de ler.
@@ -111,6 +124,15 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 Pegue o relatório de estatísticas de rastreamento do Search Console, cole no Claude com um comando de diagnóstico, e ele devolve nota de saúde, problemas priorizados e passo a passo de correção. O mesmo vale para cruzar dados do Search Console com IA e virar um diagnóstico técnico claro, com ações práticas. Não é sobre SEO avançado. É sobre parar de operar no escuro.
 
 Fontes: https://www.instagram.com/reel/DYRuoicukFm/ e https://www.instagram.com/reel/DaAiQ0ZuNw-/
+
+### Dois diagnósticos com dado exportado do Search Console
+
+Posts de 8 e 10 de dezembro de 2026 reforçam o mesmo padrão: exportar o dado real e pedir à IA uma classificação acionável, com proibição de inventar.
+
+- **Perguntas longas (exportação de Desempenho):** separar as buscas com 5 palavras ou mais e as que são perguntas (como, quanto, qual, onde, vale a pena); juntar as que pedem a mesma resposta; para cada grupo, mostrar a pergunta como o cliente escreve, impressões, posição média e a página que aparece hoje; ordenar por impressões; não inventar nada fora do arquivo. Depois, mandar a página atual e pedir quais perguntas ela não responde — cada pergunta que falta vira seção própria, com a resposta já na primeira linha. Ver o contexto da atualização de dezembro no arquivo 07.
+- **URLs não indexadas (exportação de Páginas):** categorizar a lista de “Rastreada, mas não indexada”, entregar tabela categoria/quantidade/%, causa e gravidade por categoria, a divisão “corrigir” versus “o Google está certo, ignore”, as páginas reais para investigar e os padrões gerados por máquina. Detalhe no arquivo 01.
+
+Fontes: https://www.instagram.com/reel/Dgr_XRkzHm_/ e https://www.instagram.com/p/DgxDSmKGD5R/
 
 ## Gemini cuidando do Perfil da Empresa
 
@@ -159,6 +181,12 @@ Google Analytics (quem visita e o que converte), Search Console (como o Google e
 
 Fonte: https://www.instagram.com/p/Dag2F3QPReb/
 
+## Claude Code: plugins e MCP de Semrush/Ahrefs
+
+Post de 16 de dezembro de 2026, com 7 plugins para o Claude Code. Para quem vive de Google, os dois decisivos são os MCPs de dados: Semrush (palavra-chave e concorrente direto no Claude Code) com `claude mcp add semrush https://mcp.semrush.com/v2/mcp -t http` e Ahrefs (perguntar em português onde o site perde tráfego) com `claude mcp add ahrefs https://api.ahrefs.com/mcp/mcp -t http`. Os outros cinco são de fluxo: OmniRoute (liga a centenas de provedores de IA, vários com camada grátis, e troca quando um estoura o limite), Claude Mem (memória entre sessões), Headroom (comprime o lixo antes do modelo, gastando menos tokens), Claude Code Setup (plugin oficial da Anthropic que lê o projeto e recomenda hooks, skills e subagentes) e Task Observer (sugere melhorias nas skills e só aplica com aprovação). Avisos dele: Semrush e Ahrefs pedem plano pago e cada consulta gasta unidades de API do plano; os cinco primeiros têm versão grátis; cada ferramenta tem os próprios termos — não usar com código de cliente. A frase que resume: ferramenta não faz SEO sozinha, quem pergunta certo faz.
+
+Fonte: https://www.instagram.com/p/DhAm7L7FBwd/
+
 ## O que fazer
 
 - Mapeie intenção e entidades antes de escrever qualquer linha — use o Prompt Mestre em 4 etapas.
@@ -166,6 +194,7 @@ Fonte: https://www.instagram.com/p/Dag2F3QPReb/
 - Use a IA para auditar, estruturar e revisar: Schema, FAQ, striking distance, cobertura de conteúdo, diagnóstico técnico.
 - Escreva seção por seção, controlando contexto, termos e profundidade — nunca um artigo inteiro de uma vez.
 - Teste o site como um cliente faria via ChatGPT: cole o link e pergunte como paciente/cliente (“atende meu convênio? abre no sábado? como marco?”). Se ele não achar, seu site não deixou isso claro.
+- Se usar Claude Code, conecte os MCPs de Semrush/Ahrefs para dado de palavra-chave, concorrente e perda de tráfego dentro do fluxo — lembrando que são pagos e cada consulta gasta unidades de API; não usar plugin de terceiros com código de cliente.
 - Meça o que a IA cita: AI Performance do Bing, tráfego de chatgpt.com no Analytics e share of voice por prompt.
 
 ## O que NÃO fazer
@@ -183,5 +212,6 @@ Fonte: https://www.instagram.com/p/Dag2F3QPReb/
 - [ ] FAQ gerada a partir de perguntas reais do cliente, com Schema FAQPage validado?
 - [ ] Conteúdo antigo auditado com as 4 auditorias do Claude?
 - [ ] Search Console diagnosticado com IA, com problemas priorizados?
+- [ ] Redação com IA feita seção por seção a partir da outline (H1/H2/H3 + perguntas reais), com centralidade tópica e desambiguação, aprovando cada seção?
 - [ ] Teste do ChatGPT como cliente feito nas 5 perguntas que mais importam?
 - [ ] Citações medidas no Bing AI Performance e no Analytics?

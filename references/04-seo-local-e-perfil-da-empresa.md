@@ -35,6 +35,22 @@ Seu nome, endereço e telefone ficam iguais nos dois lados. E é essa consistên
 
 Fonte: https://www.instagram.com/p/Dd3z6zfHDve/
 
+## Oferta no Perfil da Empresa: vitrine que aponta para a seção certa do site
+
+Post de 9 de dezembro de 2026. Além de foto e horário, o Perfil tem um tipo de post que funciona como vitrine de promoção na Pesquisa e no Maps: a Oferta. O passo a passo:
+
+1. No Perfil da Empresa, em Posts, adicionar postagem e escolher Oferta.
+2. Colocar título, datas de início e fim e uma foto.
+3. Publicar a mesma oferta no site, numa seção só dela.
+4. Copiar o link dessa seção e colar em “Link para resgatar a oferta”.
+5. Publicar.
+
+O ponto decisivo é o passo 4: quem clica cai direto na promoção, não na home. Segundo a ajuda do Google citada por ele, com o post Ativo a oferta aparece na Pesquisa e no Maps, e a IA do Google já puxa ofertas para as respostas. Na leitura dele, a mesma oferta no perfil e no site pesa mais, porque as duas fontes confirmam a mesma coisa sobre o business.
+
+Dois cuidados: setor regulamentado (bebida alcoólica, farmácia, serviço financeiro, entre outros) pode postar, mas não pode falar do produto no post; e oferta tem validade — quando vence, sai do ar, então é preciso publicar uma nova em vez de deixar a vitrine vazia.
+
+Fonte: https://www.instagram.com/p/DgudPdCJeTE/
+
 ## Serviços com descrição: o erro de 2 minutos que custa R$ 2.000
 
 A maioria das empresas comete um erro simples no Google Maps: lista os serviços, mas não explica nada sobre eles. Para o Google, isso significa contexto zero.
@@ -155,6 +171,18 @@ Fonte: https://www.instagram.com/p/DbauCTTnB6P/ e https://www.instagram.com/p/De
 
 O Google criou um atendente de IA para o Perfil da Empresa, mas por enquanto só para convidados. É um sinal de que o atendimento e a resposta a dúvidas dentro do perfil vão pesar cada vez mais.
 
+## Raio-x do concorrente nº 1 do Maps com Claude no Chrome
+
+Post de 15 de dezembro de 2026. Fluxo para comparar, campo a campo, com o primeiro resultado orgânico do Maps: pesquisar serviço + cidade no Google, pular o patrocinado, abrir o perfil do 1º que não é anúncio e, com a extensão do Claude no Chrome aberta ao lado da página, rodar dois prompts — o primeiro lê o perfil inteiro (categoria principal e secundárias, nota e nº de avaliações, respostas às avaliações, fotos, serviços, descrição, horários e postagens), monta uma tabela e diz o que esse perfil tem que o seu não tem; o segundo transforma isso num plano completo em ordem de prioridade para passar o concorrente, com proibição expressa de inventar serviço que você não faz e de copiar o texto dele. No teste relatado ("dentista em brasília"), o 1º colocado tinha 168 avaliações com nota 5,0, mas só uma categoria, nenhuma descrição, nenhuma postagem e nenhuma resposta às avaliações recentes — lacunas fáceis de superar. A lógica: o Google ordena o mapa por relevância, distância e popularidade; distância não se muda, as outras duas o raio-x mostra onde estão. Avisos: o Claude no Chrome é dos planos pagos; nunca copiar texto do concorrente nem cadastrar serviço que não presta.
+
+Fonte: https://www.instagram.com/p/Dg98XkCFIIa/
+
+## Áreas de atendimento no Perfil, não lista de cidades no site
+
+Post de 17 de dezembro de 2026 (detalhe do spam update de dezembro no arquivo 07): em vez do bloco de cidades/bairros no rodapé do site, cadastrar as regiões atendidas no Perfil da Empresa — dá para cadastrar até 20 áreas de cobertura — e, no site, dizer onde atende numa frase só. Não trocar a lista por uma página clonada para cada bairro, que o Google também trata como spam.
+
+Fonte: https://www.instagram.com/p/DhDBVIIJFa1/
+
 ## O que fazer
 
 - Perfil completo, verificado e atualizado: nome, endereço, telefone e site sem divergência.
@@ -164,7 +192,9 @@ O Google criou um atendente de IA para o Perfil da Empresa, mas por enquanto só
 - Fotos e vídeos atualizados, com geotag e metadados.
 - Botão de WhatsApp ativado, se disponível; telefone atendido.
 - Cadastros consistentes em Apple Business, Bing Places, Reclame Aqui, LinkedIn e Instagram profissional.
-- Posts, ofertas e novidades publicados com constância.
+- Raio-x do concorrente nº 1 orgânico do Maps (categoria, nota, avaliações e respostas, fotos, serviços, descrição, horários, postagens) e plano priorizado a partir das lacunas dele — sem copiar texto nem inventar serviço.
+- Áreas de cobertura cadastradas no Perfil (até 20) em vez de lista de cidades no rodapé do site; no site, onde atende numa frase só.
+- Posts, ofertas e novidades publicados com constância. Oferta ativa com título, datas e foto, espelhada numa seção própria do site, com o link de resgate apontando para essa seção (não para a home) e renovada quando vencer; em setor regulamentado, sem falar do produto no post.
 
 ## O que NÃO fazer
 
@@ -173,6 +203,7 @@ O Google criou um atendente de IA para o Perfil da Empresa, mas por enquanto só
 - Não pedir avaliação só para cliente satisfeito, nem ditar o texto, nem pagar por avaliação.
 - Não deixar horário errado: estar aberto na hora da busca é um dos fatores que mais pesam.
 - Não tratar o Perfil da Empresa como vitrine parada.
+- Não listar cidades/bairros no rodapé do site nem clonar página por bairro — é excesso de palavras-chave na política de spam do Google.
 
 ## Checklist rápido deste tema
 
@@ -185,6 +216,8 @@ O Google criou um atendente de IA para o Perfil da Empresa, mas por enquanto só
 - [ ] Fotos com geotag e metadados?
 - [ ] WhatsApp ativado e telefone atendido?
 - [ ] Apple Business, Bing Places, Reclame Aqui, LinkedIn e Instagram profissional cadastrados e consistentes?
-- [ ] Posts e ofertas com constância?
+- [ ] Áreas de cobertura no Perfil (até 20) e nenhuma lista de cidades no rodapé do site?
+- [ ] Raio-x do concorrente nº 1 do Maps feito e lacunas viraram plano priorizado?
+- [ ] Posts e ofertas com constância? Oferta ativa espelhada no site, com link de resgate para a seção da promoção e validade acompanhada?
 
 O checklist completo, com os 3 cenários (construir, auditar, pré-entrega), está no arquivo 08.

@@ -66,11 +66,23 @@ Fonte: https://www.instagram.com/p/DeMXSkLHOAR/
 
 Em 30 de novembro de 2026, ele alertou: o Google avisou que vai mexer no ranking em dezembro. A recomendação recorrente para qualquer atualização é a mesma: não mudar tudo no desespero, medir no Search Console, limpar conteúdo repetido e sem revisão, e esperar a atualização terminar antes de concluir o que aconteceu.
 
+Post de 8 de dezembro de 2026 detalha o aviso: em 24 de novembro, o Google informou no painel de status que a próxima atualização principal viria em dezembro, melhorando como ele entende e classifica o conteúdo, inclusive para perguntas mais longas e complexas. A preparação que ele propõe não é reescrever o site: é minerar as perguntas longas que já chegam. Quem pesquisa o termo genérico ainda está olhando; quem pesquisa a pergunta inteira — preço, cidade, condição — já está perto de comprar, e essas buscas já estão escondidas no Search Console. O fluxo: exportar Desempenho, pedir a uma IA que separe as buscas de 5 palavras ou mais e as perguntas, agrupe as que pedem a mesma resposta com impressões, posição média e página atual, ordene por impressões e não invente nada fora do arquivo; depois confrontar a página que aparece hoje e transformar cada pergunta sem resposta em seção própria, respondida na primeira linha (detalhe no arquivo 06). Isso conversa com o filtro de 8+ palavras do arquivo 01: lá, a pergunta exata vira subtítulo; aqui, o agrupamento mostra o conjunto de perguntas que a página ainda não cobre.
+
+Fonte: https://www.instagram.com/reel/Dgr_XRkzHm_/
+
+## Spam update de dezembro de 2026: lista de cidades no rodapé
+
+Post de 17 de dezembro de 2026. O spam update de dezembro começou em 8/dez e terminou em 9/dez, no mundo todo. O alvo nomeado: o bloco de cidades/bairros no rodapé do site ("dentista Moema, dentista Vila Mariana, implante Moema..."). A política de spam do Google chama isso de excesso de palavras-chave, citando blocos de texto que listam cidades e regiões em que a página tenta ser classificada; o risco declarado é classificação mais baixa ou nem aparecer nos resultados. O que fazer no lugar: cadastrar as regiões atendidas no Perfil da Empresa (até 20 áreas de cobertura), dizer no site numa frase só onde atende e não trocar a lista por página clonada para cada bairro, que também é spam. Teste rápido dele: ler o rodapé em voz alta — se não soa natural, apagar. Para ler a regra, pesquisar "políticas de spam do Google".
+
+Fonte: https://www.instagram.com/p/DhDBVIIJFa1/
+
 ## Search generative AI: a caixinha
 
 Em Configurações do Search Console, numa seção nova chamada Search generative AI, são duas opções: incluir seu site nas AI Overviews e no AI Mode, ou excluir. Já vem incluído por padrão. Excluir não derruba o ranking — o Google diz que esse controle não é usado como sinal de posição no resto da busca. Você só some de onde o cliente pergunta hoje. Não é a mesma coisa que o Google-Extended, que cuida de treinamento de modelo e não tem efeito nas AI Overviews. E a caixinha vale só para os recursos de IA do Google; não afeta ChatGPT, Gemini, Claude ou Perplexity. Ainda está em liberação gradual.
 
-Fontes: https://www.instagram.com/p/DbnYWZgCoDO/ e https://www.instagram.com/p/DdEGbVHHBiB/
+Post de 11 de dezembro de 2026 acrescenta três detalhes: a inclusão/exclusão vale também para o Discover; a mudança leva de 1 a 2 dias para valer; e o risco prático não é você excluir, é alguém da equipe ou da agência mexer sem você saber — o lugar não fica vazio, o concorrente continua aparecendo. Por isso a conferência entra na auditoria, mesmo vindo incluído por padrão.
+
+Fontes: https://www.instagram.com/p/DbnYWZgCoDO/ , https://www.instagram.com/p/DdEGbVHHBiB/ e https://www.instagram.com/reel/DgzqqjrvloR/
 
 ## O relatório de IA generativa do Search Console
 
@@ -78,7 +90,7 @@ O Search Console ganhou um relatório de IA generativa, dentro de Desempenho: al
 
 E aqui está por que isso é boa notícia para quem é pequeno: o Google está recompensando conteúdo único, não conteúdo genérico feito em série só para ranquear. Conteúdo único é justamente o que você tem e a máquina não: sua experiência, sua expertise, seus estudos de caso, suas opiniões. A IA está deixando o conteúdo humano mais valioso, não menos. Má notícia só para quem está tentando enganar o sistema.
 
-Fonte: https://www.instagram.com/p/DdG0gXFFO0q/
+Fontes: https://www.instagram.com/p/DdG0gXFFO0q/ e, reforçando em 14 de dezembro de 2026 (mesmo relatório, com o fluxo de achar perguntas reais no AnswerThePublic e responder uma melhor que todos), https://www.instagram.com/p/Dg7aY7UHaOv/
 
 ## O Search Console passou a mostrar os cliques da IA
 
@@ -114,12 +126,14 @@ Fonte: https://www.instagram.com/p/DaqBv6cHOnu/
 - Espere a atualização terminar.
 - Compare antes e depois no Search Console, página por página.
 - Cace páginas repetidas feitas em massa por IA e sem revisão.
+- Apague lista de cidades/bairros do rodapé (excesso de palavras-chave na política de spam); regiões atendidas vão para as áreas de cobertura do Perfil (até 20) e, no site, numa frase só.
 - Meça citação e share of voice, não só posição e sessões.
 - Mostre a relação entre presença orgânica e CAC.
 
 ## O que NÃO fazer
 
 - Não use texto cheio de palavra-chave repetida, conteúdo copiado, página criada só para robô, link comprado em massa e avaliação falsa.
+- Não liste cidades/bairros no rodapé nem clone página por bairro para tentar classificar em cada região.
 - Não produza conteúdo em série sem nada próprio dentro, feito por máquina ou por gente.
 - Não avalie a busca com IA só pelo número de cliques — o tráfego é menor, mas muito mais qualificado.
 - Não ignore que a busca se espalhou: Google, Bing, ChatGPT, YouTube, Reddit, TikTok e Instagram são busca.
@@ -128,8 +142,9 @@ Fonte: https://www.instagram.com/p/DaqBv6cHOnu/
 
 - [ ] Search Console monitorado antes, durante e depois de cada atualização?
 - [ ] Páginas repetidas por IA revisadas e podadas?
+- [ ] Nenhuma lista de cidades no rodapé; áreas de cobertura cadastradas no Perfil?
 - [ ] Relatório de IA generativa do Search Console acompanhado?
 - [ ] Filtro Multimodal verificado (quem chega por foto)?
-- [ ] Configuração Search generative AI conferida (incluído por padrão)?
+- [ ] Configuração Search generative AI conferida (incluído por padrão; vale para AI Overviews, AI Mode e Discover; mudança leva 1–2 dias)?
 - [ ] Site legível para agentes de IA (acessibilidade, Schema, HTML sem depender de JavaScript)?
 - [ ] CAC relacionado à presença orgânica, não só ranking?
