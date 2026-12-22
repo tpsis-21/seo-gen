@@ -201,6 +201,20 @@ O Google também liberou no Search Console a propriedade de rede social: dá par
 
 Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/DdWIP16lOHp/
 
+### Facebook como superfície de busca: espelhar o Instagram
+
+Post de 21 de dezembro de 2026. A tese: muita empresa abandonou o Facebook, mas o Google não — ele cita números do Semrush (estimativa da ferramenta, Brasil) de crescimento forte das buscas em que o Facebook aparece entre nov/2025 e nov/2026, citações frequentes do Facebook por IAs e centenas de milhões de visitas mensais vindas do Google. Trate os números como estimativa citada, não como medição própria.
+
+A tática dele, sem gravar nada novo:
+
+1. Na Central de Contas do Instagram, ligar o compartilhamento automático para a página da empresa no Facebook, de modo que cada post/reel já nasça espelhado lá.
+2. Abrir a legenda com a frase exata que o cliente digitaria no Google (serviço + cidade, no exemplo dele) — é essa primeira frase que funciona como título pesquisável.
+3. Colar abaixo a transcrição da fala do vídeo, para a máquina ter texto completo para indexar e citar, não só a capa.
+
+Isso complementa a regra dos primeiros 125 caracteres da legenda: a mesma legenda serve ao Instagram, ao Facebook espelhado e à busca.
+
+Fonte: https://www.instagram.com/reel/DhNiSZ0zQpt/
+
 ## O que fazer
 
 - Defina a casa oficial e aponte todos os perfis para ela, com os mesmos dados.
@@ -214,6 +228,7 @@ Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/D
 - Audite a presença além do site: dos 30 lugares que a IA olha, em quais o business não está? Priorize os do nicho.
 - Responda no site as 10 perguntas que mais chegam no WhatsApp, com a resposta na primeira frase e declarando o que a empresa não faz — senão o Reclame Aqui (fonte mais citada do ChatGPT sobre empresas brasileiras nos dados citados) responde por você.
 - Se houver um segundo ativo real (livro, curso, pessoa), sustente-o com registros de terceiros e ligue-o explicitamente à empresa.
+- Espelhe o Instagram na página do Facebook (compartilhamento automático na Central de Contas): primeira frase da legenda igual ao que o cliente digitaria no Google e transcrição da fala do vídeo abaixo, para o conteúdo existir como texto pesquisável e citável também fora do Instagram.
 
 ## O que NÃO fazer
 
@@ -237,3 +252,4 @@ Fontes: https://www.instagram.com/p/Dca9HEqnM66/ e https://www.instagram.com/p/D
 - [ ] Business cadastrado e verificado no ChatGPT, com citações acompanhadas no painel?
 - [ ] Lacunas dos 30 lugares que a IA olha auditadas e priorizadas por nicho?
 - [ ] As 10 perguntas mais frequentes do WhatsApp respondidas no site (resposta na primeira frase, incluindo o que a empresa não faz), para o Reclame Aqui não ser a fonte que responde pela empresa?
+- [ ] Instagram espelhado na página do Facebook, com a primeira frase da legenda igual à busca do cliente e a transcrição do vídeo na legenda?

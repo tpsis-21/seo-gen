@@ -36,6 +36,7 @@ Use nesta ordem. Nada disso garante primeira posição — mas sem isso, você n
 - [ ] **Obrigatório.** Entidade definida: quem é, o que faz, para quem, onde atende, por que confiar.
 - [ ] **Obrigatório.** Casa oficial definida: um endereço canônico para onde todos os perfis apontam.
 - [ ] **Obrigatório.** Intenção mapeada antes do texto: autocomplete, People Also Ask, AnswerThePublic, Trends e Keyword Gap do concorrente.
+- [ ] Mapa busca → página montado antes da arquitetura (ex.: Planejador de palavras-chave, serviços em rodadas de até 10): uma página por necessidade, variações sinônimas agrupadas na mesma página, busca volumosa fora da oferta cortada.
 - [ ] **Obrigatório.** Arquitetura por tema e intenção: pilar + satélites + links internos (silos), sem canibalização.
 - [ ] **Obrigatório.** Uma página por intenção; cada pergunta diferente que merece resposta própria vira página ou seção citável.
 - [ ] Nome, endereço e telefone idênticos aos do Perfil da Empresa, em todos os lugares.
@@ -66,6 +67,7 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] **Obrigatório.** O Google consegue entrar e ler o site (teste em 10 segundos).
 - [ ] Código-fonte contém o texto principal (Ctrl+F numa frase própria) — site que só monta o texto no navegador chega em branco para ChatGPT/Claude; página pronta no servidor.
 - [ ] Âncoras internas com o nome do serviço, nunca "clique aqui"; Schema LocalBusiness com `sameAs` para os perfis oficiais.
+- [ ] Conversão e confiança no lançamento (lista de 20 coisas de 18/12/2026, itens ainda não cobertos acima): CTA acima da dobra e CTA fixo no celular; página de obrigado após o envio do formulário; breadcrumbs nas páginas internas; cases com resultado e avaliações reais visíveis; prazo de resposta declarado; mapa e como chegar quando houver endereço; foto real da equipe. O restante da lista (404 personalizada, links internos, FAQ, robots.txt, título único, meta description, imagem de compartilhamento, alt text, schema local, privacidade, Analytics) já está nos itens acima e em A3/A4.
 
 ### A3. Conteúdo citável desde o dia 1
 
@@ -87,6 +89,7 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] GPTBot, OAI-SearchBot (busca do ChatGPT) e crawlers de IA liberados; HTML que não depende de JavaScript; sitemap e llms.txt — lembrando que a busca do Google ignora o llms.txt.
 - [ ] Botão de fonte preferencial do Google instalado.
 - [ ] Instagram com a opção de aparecer em resultados de busca ligada; primeiros 125 caracteres da legenda com o que o cliente digitaria.
+- [ ] Compartilhamento automático do Instagram para a página do Facebook ligado na Central de Contas; legenda abre com a busca exata do cliente e traz a transcrição da fala do vídeo, para o Facebook espelhado também ser indexado e citado.
 
 ### A5. Local (só se houver endereço ou área de atendimento)
 

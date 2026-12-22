@@ -31,6 +31,19 @@ A tradução para SEO: o termo exato que o cliente digita e que está subindo vi
 
 Fonte: https://www.instagram.com/reel/Dgw9jfmzY_y/
 
+### Mapa busca → página com o Planejador de palavras-chave
+
+Post de 21 de dezembro de 2026, com o próprio site da SEO Genome como exemplo. O fluxo: com o Claude operando o Chrome, abrir o Planejador de palavras-chave do Google (grátis, mas pede conta do Google Ads) e informar os serviços da empresa em rodadas de até 10 por vez, que é o limite da ferramenta. No exemplo, 4 rodadas devolveram 3.404 buscas com volume mensal no Brasil; a partir delas ele montou o mapa de qual busca pertence a qual página — saíram 14 páginas, da busca mais volumosa à mais específica.
+
+Duas regras de leitura desse mapa:
+
+- **Uma página por necessidade, não por variação.** Termos sinônimos da mesma intenção (no exemplo, as variações de "consultor/agência/empresa de SEO") apontam para a mesma página; clonar página para cada variação é tratado como spam.
+- **Volume alto fora da oferta sai do mapa.** Busca grande que não corresponde ao que a empresa vende não vira página, por maior que seja o número.
+
+Cuidados com o dado: o volume do Planejador é aproximado e, em conta do Google Ads sem anúncio ativo, pode aparecer em faixa larga (por exemplo, de 1 mil a 10 mil) em vez de número exato — serve para priorizar e agrupar, não como promessa de tráfego. Sem anúncio no ar, a conta não gera cobrança, segundo o post.
+
+Fonte: https://www.instagram.com/p/DhNbeipnb88/
+
 ## Mapear a pergunta pelo tipo certo de conteúdo
 
 Não basta listar perguntas. Cada pergunta vira um ativo estratégico quando mapeada pelo tipo certo de conteúdo:
@@ -155,6 +168,7 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 ## O que fazer
 
 - Comece pela intenção, não pela palavra: autocomplete, People Also Ask, AnswerThePublic e Trends.
+- Monte o mapa busca → página com o Planejador de palavras-chave: serviços em rodadas de até 10, agrupando variações da mesma necessidade numa página só e cortando busca volumosa que não é o que a empresa vende; volume em conta sem anúncio ativo pode vir em faixa, então use para priorizar, não como promessa.
 - Uma pergunta, uma página — ou uma seção citável dentro da página certa.
 - Resposta direta no primeiro parágrafo, com nome, o que faz, para quem e preço na mesma frase.
 - Monte pilar + satélites + links internos, e revise o que já está quase ranqueando antes de criar conteúdo novo.
@@ -165,6 +179,7 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 
 - Não escrever no achismo, sobre o que você acha importante.
 - Não transformar cada pergunta em um artigo novo sem checar se ela cabe como seção citável.
+- Não clonar página para cada variação da mesma busca — uma página por necessidade; variação sinônima vai para a mesma página.
 - Não despejar todas as perguntas num blog genérico que não ranqueia.
 - Não usar H2 como filtro nem deixar heading vazio.
 - Não medir conteúdo só por volume: 30 artigos por mês para resolver o que cabia em um parágrafo é desperdício.
@@ -172,6 +187,7 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 
 ## Checklist rápido deste tema
 
+- [ ] Mapa busca → página montado (Planejador de palavras-chave ou equivalente), com variações da mesma necessidade agrupadas e buscas fora da oferta cortadas?
 - [ ] Cada página responde uma intenção clara, com a pergunta no título ou no H1?
 - [ ] A resposta está no primeiro parágrafo, com nome, o que faz, para quem e preço?
 - [ ] Pilar e satélites ligados por links internos, sem canibalização?

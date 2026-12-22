@@ -43,6 +43,7 @@
 - Define one canonical home for the entity and point every profile to that address.
 
 - Map search intent before you write any text and use autocomplete and People Also Ask and AnswerThePublic and Trends and the keyword gap against the main competitor.
+- Build a search to page map before the architecture, for example with the Google Keyword Planner in rounds of up to ten services, and group synonymous variations of the same need onto one page and cut high volume searches that are not what the business sells and never clone a page per variation.
 
 - Build the architecture by topic and intent with one pillar page and satellite pages and internal links and no two pages competing for the same intent.
 
@@ -91,6 +92,7 @@
 - Test an AI built or client rendered site by searching its page source for a real sentence and by reading the tested page in Search Console URL Inspection and require server rendered pages when a crawler sees a blank page because AI crawlers rarely wait for JavaScript.
 - Remove any footer block that lists cities or neighbourhoods to rank in each region because Google spam policy treats it as keyword stuffing and put the served regions in the business profile service areas instead and state where the business serves in one sentence on the site.
 - Compare the profile field by field with the first organic Maps competitor for service plus city and turn the gaps in category and description and posts and review replies into a prioritised plan without copying the competitor text or inventing services.
+- Mirror Instagram posts to the business Facebook page through automatic sharing in the Accounts Center and open each caption with the exact phrase a customer would search and include the video transcript below it so the mirrored post exists as searchable and citable text.
 
 - Preserve URLs and titles and content in a redesign and map every redirect before you publish the new site.
 
