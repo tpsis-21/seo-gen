@@ -223,6 +223,12 @@ A lista repete o básico já registrado (robots.txt sem fechar o site inteiro, n
 
 Fonte: https://www.instagram.com/reel/DhDR8H5ve9z/
 
+## Migração de endereço sem mapeamento: o caso da queda de 84%
+
+Post de 23 de dezembro de 2026, caso relatado: o cliente mudou o site de endereço e os cliques vindos do Google caíram de cerca de 50 por dia para 8 (−84%). A sequência de recuperação aplicada, sempre com o sim do dono antes de cada correção: ler o site inteiro; redirecionar (301) o endereço antigo para o oficial; título, descrição e canonical em cada página; página que não existe respondendo 404 de verdade; sitemap arrumado; textos repetidos juntados e blog organizado por assuntos (6, no caso); home e blog entregues prontos no servidor, em HTML; e a ficha da empresa nos dados estruturados. Resultado relatado: +375% em uma semana. A lição que fica: mudar o site sem mapear antes o que já trazia cliente é o jeito mais rápido de sumir do Google — o mapeamento de URLs e redirects vem antes da troca, não depois da queda.
+
+Fonte: https://www.instagram.com/reel/DhSocysTgX_/
+
 ## O que fazer
 
 - Comece toda auditoria pelo básico: title, meta description, H1, hierarquia de headings, canonical, robots e sitemap.

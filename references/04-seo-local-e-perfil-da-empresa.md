@@ -183,6 +183,18 @@ Post de 17 de dezembro de 2026 (detalhe do spam update de dezembro no arquivo 07
 
 Fonte: https://www.instagram.com/p/DhDBVIIJFa1/
 
+## Postar no Perfil: cadência, arquivamento e botão para a página do serviço
+
+Post de 22 de dezembro de 2026 (fonte citada: Central de Ajuda do Perfil da Empresa no Google). O Perfil aceita post de atualização, oferta ou evento; o post ativo aparece na Pesquisa e no Maps, mas depois de 6 meses ele é arquivado — por isso perfil parado desde o último feriado parece business parado, e 1 post por semana resolve a cadência mínima. Ideias que não acabam: serviço novo, novidade na loja, ferramenta nova, alguém novo na equipe ou uma oferta. O detalhe que faz diferença: o botão do post apontando para a página daquele serviço no site (não para a home) — quem viu o post no Google cai direto onde fecha. É a mesma lógica já registrada para a oferta, valendo para qualquer tipo de post.
+
+Fonte: https://www.instagram.com/p/DhQANDoHca_/
+
+## Automatizar o Perfil com Claude via Windsor.ai
+
+Post de 23 de dezembro de 2026, rota alternativa à API direta registrada acima: no Windsor.ai, procurar Google Business Profile e conectar com a conta do Google da ficha; no Claude, ativar o Windsor nos conectores e pedir para listar os perfis gerenciados; depois pedir os dados da ficha (ligações e cliques no site, mês a mês). Na rotina que ele relata, o Claude também publica: responde cada avaliação citando o serviço e a cidade, faz 3 postagens por semana puxando do blog, dos vídeos e das reuniões, e sobe uma foto nova por semana (você tira, ele publica). O post não informa custo do Windsor.ai — conferir plano e limites antes de adotar, e manter aprovação humana do que é publicado.
+
+Fonte: https://www.instagram.com/reel/DhSeHz4zS7h/
+
 ## O que fazer
 
 - Perfil completo, verificado e atualizado: nome, endereço, telefone e site sem divergência.
@@ -194,7 +206,8 @@ Fonte: https://www.instagram.com/p/DhDBVIIJFa1/
 - Cadastros consistentes em Apple Business, Bing Places, Reclame Aqui, LinkedIn e Instagram profissional.
 - Raio-x do concorrente nº 1 orgânico do Maps (categoria, nota, avaliações e respostas, fotos, serviços, descrição, horários, postagens) e plano priorizado a partir das lacunas dele — sem copiar texto nem inventar serviço.
 - Áreas de cobertura cadastradas no Perfil (até 20) em vez de lista de cidades no rodapé do site; no site, onde atende numa frase só.
-- Posts, ofertas e novidades publicados com constância. Oferta ativa com título, datas e foto, espelhada numa seção própria do site, com o link de resgate apontando para essa seção (não para a home) e renovada quando vencer; em setor regulamentado, sem falar do produto no post.
+- Posts, ofertas e novidades publicados com constância: pelo menos 1 post por semana (atualização, oferta ou evento), lembrando que o post é arquivado depois de 6 meses; botão do post apontando para a página daquele serviço no site, não para a home. Oferta ativa com título, datas e foto, espelhada numa seção própria do site, com o link de resgate apontando para essa seção (não para a home) e renovada quando vencer; em setor regulamentado, sem falar do produto no post.
+- Site e Perfil dizendo a mesma coisa, inclusive nas respostas às perguntas pré-visita (estacionamento, pet, como é o lugar): divergência entre as fontes é avisada ao cliente pela IA do Google.
 
 ## O que NÃO fazer
 

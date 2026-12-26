@@ -73,6 +73,10 @@ Você otimiza para 1 busca. A IA faz 4. Ela pega a sua pergunta e quebra em vár
 
 Fonte: https://www.instagram.com/p/Daq-ZkAPOf7/
 
+Post de 23 de dezembro de 2026 aplica o fan-out ao negócio local, com teste no Modo IA e buscas locais reais: a pergunta do cliente é quebrada em várias, e é isso que abre espaço para o site de um business pequeno entrar na resposta. As 3 coisas que a IA olha antes de indicar, segundo o que o Google explicou e ele testou: (1) a resposta às perguntas que o cliente faz antes de ir — tem estacionamento, aceita pet, como é o lugar; (2) se o que está publicado bate entre as fontes — quando site e Perfil da Empresa divergem, a IA avisa o cliente da divergência; (3) o que os clientes falam nas avaliações. O resto do post repete o que já está no arquivo 05: parar de criar arquivo especial para IA, picotar o texto, reescrever tudo para robô e comprar menção falsa.
+
+Fonte: https://www.instagram.com/p/DhSjRUVnTMc/
+
 ## Como ser citado pelo ChatGPT — as 9 coisas que você controla
 
 1. **Fundação da entidade** — nome e marca consistentes, página Sobre de verdade, Schema Organization e perfis vinculados.

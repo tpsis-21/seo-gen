@@ -101,6 +101,7 @@ Fonte: https://www.instagram.com/p/Debu6ovFCnU/
 - [ ] WhatsApp ativado na busca, se disponível; telefone atendido.
 - [ ] Áreas de cobertura cadastradas no Perfil (até 20); nenhuma lista de cidades/bairros no rodapé do site.
 - [ ] Se houver promoção: oferta no Perfil espelhada numa seção própria do site, link de resgate para essa seção (não para a home), datas acompanhadas; setor regulamentado sem falar do produto no post.
+- [ ] Rotina de post no Perfil definida: pelo menos 1 por semana (atualização, oferta ou evento; post arquiva depois de 6 meses), botão apontando para a página do serviço no site, não para a home.
 
 ### A6. Antes de publicar
 
@@ -129,6 +130,7 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 - [ ] Bing Webmaster Tools > AI Performance: quais páginas a IA já cita, e o que elas têm que as outras não têm.
 - [ ] Analytics: tráfego por origem, incluindo chatgpt.com, Perplexity, Gemini e Bing.
 - [ ] Share of voice: rode as 10 perguntas do cliente numa IA e conte quantas vezes o negócio aparece.
+- [ ] Perguntas candidatas (AnswerThePublic ou equivalente) filtradas pela coluna Backlinks na análise de SERP do Semrush: priorizar a pergunta com página de zero backlink ranqueando; SERP só de página cheia de backlink, trocar a pergunta.
 - [ ] Teste do ChatGPT como cliente: cole o link do site e pergunte como cliente (“atende meu convênio? abre no sábado? como marco?”). Se ele não achar, o site não deixou isso claro.
 
 ### B2. Correções técnicas por impacto
@@ -139,7 +141,7 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 - [ ] Headings corrigidos: nada de H2 como filtro nem heading vazio.
 - [ ] Schema validado; FAQPage, Product e Organization/LocalBusiness onde fizer sentido.
 - [ ] Páginas repetidas fundidas; redirects para a página certa, nunca tudo para a home.
-- [ ] Redesign: URLs, títulos e conteúdo preservados; redirects mapeados antes de publicar.
+- [ ] Redesign ou troca de endereço: URLs, títulos e conteúdo preservados; redirects 301 do endereço antigo para o oficial mapeados antes de publicar (mapear o que já traz cliente antes da troca — sem isso, a queda pode passar de 80%); título, descrição e canonical por página; 404 de verdade; sitemap refeito; textos repetidos juntados; home e blog em HTML pronto no servidor; ficha da empresa nos dados estruturados.
 - [ ] Site refeito com IA conferido: código-fonte com o texto principal e Inspeção de URL ("Ver página testada") mostrando o conteúdo; se o robô vê folha em branco, renderização no servidor.
 - [ ] Rodapé sem lista de cidades/bairros (spam de excesso de palavras-chave); regiões nas áreas de cobertura do Perfil.
 

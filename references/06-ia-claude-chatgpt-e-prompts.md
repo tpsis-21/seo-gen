@@ -187,6 +187,12 @@ Post de 16 de dezembro de 2026, com 7 plugins para o Claude Code. Para quem vive
 
 Fonte: https://www.instagram.com/p/DhAm7L7FBwd/
 
+## O stack dele, por tarefa (post de 22 de dezembro de 2026)
+
+Na ordem em que ele trabalha. Para ranquear: Perfil da Empresa no Google, o próprio site (a base de tudo), Rank Math e Claude Code — Rank Math em vez de Yoast porque a versão grátis já traz redirecionamentos, monitor de erro 404, schema e até 5 palavras-chave de foco por página. Para estudar o concorrente: Claude Code + Playwright, Semrush, SpyFu e GMB Everywhere. Para achar palavras-chave: Claude Code + DataForSEO (paga só o que usar, sem mensalidade), Search Console, Gemini Deep Research e a caixa "As pessoas também perguntam" do próprio Google. Para criar conteúdo: Wispr Flow (ditar em vez de digitar), Claude e ChatGPT Imagens. Para medir: Search Console, Google Analytics e Bing Webmaster Tools — o Bing porque é grátis e mostra quantas vezes o Copilot e os resumos de IA do Bing citam o site. O post não informa custo das demais ferramentas; várias são pagas — conferir antes de adotar.
+
+Fonte: https://www.instagram.com/reel/DhQELCjzKPB/
+
 ## O que fazer
 
 - Mapeie intenção e entidades antes de escrever qualquer linha — use o Prompt Mestre em 4 etapas.

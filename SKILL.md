@@ -34,6 +34,7 @@
 - Count how many times the business appears when you run the ten most common customer questions in an AI assistant and record the result as share of voice for those prompts.
 - Audit where the business is absent from the places an AI reads beyond its own site and prioritise the sources of its niche and register and verify the business in ChatGPT when that surface applies and track its citations without treating registration or a connected catalogue as a guarantee of recommendation.
 - Check the keyword gap missing terms and the AI visibility missing questions where an AI cites the competitor and not the business and prioritise intent that can become a customer over simple questions an AI already answers at the top.
+- Before fighting for a question, check the Backlinks column in the Semrush SERP analysis for that question and prefer the question where a page with zero backlinks already ranks and pick another question when every ranking page is heavy with backlinks.
 - Answer the ten questions customers ask most on WhatsApp on the site itself with the answer in the first sentence and state what the business does not do so a review or complaint site does not become the source an AI quotes about the business.
 
 ## Build a site from zero
@@ -95,6 +96,8 @@
 - Mirror Instagram posts to the business Facebook page through automatic sharing in the Accounts Center and open each caption with the exact phrase a customer would search and include the video transcript below it so the mirrored post exists as searchable and citable text.
 
 - Preserve URLs and titles and content in a redesign and map every redirect before you publish the new site.
+- In an address change or migration, map what already brings customers before the switch and redirect the old address to the official one with 301 and fix title and description and canonical on every page and make missing pages answer a real 404 and rebuild the sitemap and merge repeated texts and serve home and blog as server ready HTML and put the business record in structured data.
+- Keep the business profile posting at least once a week because a profile post is archived after six months and point the post button to the page of that service on the site and never to the home page and keep site and profile saying the same thing including pre visit answers such as parking and pets because the Google AI warns the customer when sources diverge.
 
 ## Run the pre delivery audit
 
