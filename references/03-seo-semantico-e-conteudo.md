@@ -72,6 +72,16 @@ Uma página que responde inteira ganha de três que respondem pela metade. Se n�
 
 Fontes: https://www.instagram.com/p/DaXsT_gDOVg/ e https://www.instagram.com/p/DdqulqhHH2B/
 
+### Mapa do assunto antes de escrever: cobrir o tema inteiro, não só o que tem volume
+
+Post de 29/12/2026, com estudo de caso de terceiro: site de curso de inglês parado havia 2 anos que, em cerca de 5 meses, saiu de ~10 mil para ~200 mil cliques/mês do Google escrevendo também sobre assuntos que quase ninguém pesquisa. O método relatado: montar o mapa completo do tema (tema principal e todos os galhos, inclusive os sem volume) antes da primeira linha, sem filtrar por volume de busca nem dificuldade; ligar as páginas com links dentro do texto, cada um puxando o próximo assunto, no máximo ~15 links internos por página; e responder cada pergunta direto, em frases curtas. A lógica: o Google avalia se o site cobre o assunto inteiro (conteúdo útil), não só as páginas de termo volumoso.
+
+Prompt que ele sugere para montar o mapa (Gemini/ChatGPT): informar o que a empresa vende e a cidade, pedir todos os subtemas e perguntas do cliente antes da compra — inclusive as que quase ninguém pesquisa — organizados do geral ao específico, com a indicação de qual página deve linkar para qual. Tratar a saída como rascunho de arquitetura: conferir contra a oferta real e cortar o que a empresa não vende (regra do mapa busca → página acima).
+
+Ordem de implantação num site do zero (post de 27/12/2026): autoridade tópica primeiro, porque os outros pilares dependem dela — depois linkagem interna com âncora descritiva, porta aberta para IA (robots.txt sem bloquear os bots de IA), casa da entidade (Sobre/Serviços/Contato com NAP igual ao do Perfil) e menções à marca (digital PR).
+
+Fontes: https://www.instagram.com/p/Dhh4re6Ha_O/ e https://www.instagram.com/p/DhcC4enveRP/
+
 ## O teste de 10 segundos antes de escrever
 
 No Google, digite o seu domínio, espaço, e a palavra entre aspas: `seusite.com.br "tênis de corrida para pé chato"`. O que volta são as suas páginas que o Google já ligou a esse termo. Você não começa do zero: já tem material dele sobre o seu tema.
@@ -178,6 +188,7 @@ Fonte: https://www.instagram.com/p/DaK0TVilNY8/
 - Uma pergunta, uma página — ou uma seção citável dentro da página certa.
 - Resposta direta no primeiro parágrafo, com nome, o que faz, para quem e preço na mesma frase.
 - Monte pilar + satélites + links internos, e revise o que já está quase ranqueando antes de criar conteúdo novo.
+- Monte o mapa completo do assunto antes de escrever, incluindo galhos sem volume de busca; links internos dentro do texto, no máximo ~15 por página, cada um puxando o próximo assunto.
 - Use Keyword Gap para capturar tráfego que já existe, com dificuldade baixa: aba Ausentes, KD na faixa fácil, priorizando intenção de quem pode virar cliente; e confira o AI Visibility Missing para as perguntas em que a IA cita o concorrente e não você.
 - Antes de disputar uma pergunta, confira a coluna Backlinks na análise de SERP do Semrush: página com zero backlink ranqueando é brecha de conteúdo; SERP só de página cheia de backlink é briga cara e lenta — troque a pergunta.
 - Escreva em blocos extraíveis: definição, lista, tabela, número próprio, exemplo específico.

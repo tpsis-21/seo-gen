@@ -70,6 +70,19 @@ Post de 8 de dezembro de 2026 detalha o aviso: em 24 de novembro, o Google infor
 
 Fonte: https://www.instagram.com/reel/Dgr_XRkzHm_/
 
+## Ação manual ≠ atualização: onde a punição aparece
+
+Post de 26/12/2026. Queda de tráfego tem duas naturezas diferentes e o diagnóstico muda conforme a natureza:
+
+- **Punição manual** aparece no Search Console, no relatório **Ações manuais** (e na central de mensagens). Marca verde = nenhuma punição manual. É ali que se confere primeiro quando a queda é brusca e total.
+- **Queda por atualização** (principal/core ou spam) não aparece nesse relatório. Em dezembro de 2026 foram duas: a principal de 2 a 18/dez e a de spam de 8 e 9/dez (detalhe abaixo).
+
+Casos citados no post, todos de conteúdo em massa sem valor: empresa que copiou o mapa de site de um concorrente e publicou ~1.800 artigos de IA levou punição manual e perdeu 99,52% do tráfego orgânico (estimativa Ahrefs); Datanyze −95,46% e BetterCloud −94,14% (estimativa Ahrefs); site com 2.300 artigos automáticos sem revisão perdeu 90% dos cliques (relato do dono). Estudo da Originality.ai citado: de 79 mil sites checados, 1.446 foram removidos da busca, todos com algum texto de IA e metade com 90–100% de conteúdo de IA.
+
+A regra que ele extrai: o Google não pune usar IA; pune muita página sem valor para quem lê (políticas de spam) — e o castigo pode cair no site inteiro, não só nas páginas ruins. Na auditoria, conferir Ações manuais antes de concluir que foi "o algoritmo".
+
+Fonte: https://www.instagram.com/reel/DhaQBnITqeE/
+
 ## Spam update de dezembro de 2026: lista de cidades no rodapé
 
 Post de 17 de dezembro de 2026. O spam update de dezembro começou em 8/dez e terminou em 9/dez, no mundo todo. O alvo nomeado: o bloco de cidades/bairros no rodapé do site ("dentista Moema, dentista Vila Mariana, implante Moema..."). A política de spam do Google chama isso de excesso de palavras-chave, citando blocos de texto que listam cidades e regiões em que a página tenta ser classificada; o risco declarado é classificação mais baixa ou nem aparecer nos resultados. O que fazer no lugar: cadastrar as regiões atendidas no Perfil da Empresa (até 20 áreas de cobertura), dizer no site numa frase só onde atende e não trocar a lista por página clonada para cada bairro, que também é spam. Teste rápido dele: ler o rodapé em voz alta — se não soa natural, apagar. Para ler a regra, pesquisar "políticas de spam do Google".
@@ -141,6 +154,7 @@ Fonte: https://www.instagram.com/p/DaqBv6cHOnu/
 ## Checklist rápido deste tema
 
 - [ ] Search Console monitorado antes, durante e depois de cada atualização?
+- [ ] Relatório Ações manuais conferido (verde = sem punição manual; queda por atualização não aparece ali)?
 - [ ] Páginas repetidas por IA revisadas e podadas?
 - [ ] Nenhuma lista de cidades no rodapé; áreas de cobertura cadastradas no Perfil?
 - [ ] Relatório de IA generativa do Search Console acompanhado?

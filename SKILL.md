@@ -21,6 +21,7 @@
 - Record a baseline before you change anything and include impressions and clicks and average position and citations from the tools the user can open.
 
 - Open Search Console first and read the Pages report and the Performance report and the crawl statistics.
+- Check the Manual Actions report before blaming an update for a traffic drop and treat a green check as no manual penalty and remember that core and spam update losses never appear in that report.
 
 - Sort non indexed pages into three groups and name the group for each page before you propose a fix.
 - Export the crawled but not indexed URLs and categorise the list before you write new content and separate what is your error to fix from what Google is right to ignore and investigate machine generated patterns such as the same title republished by an AI robot.
@@ -47,6 +48,7 @@
 - Build a search to page map before the architecture, for example with the Google Keyword Planner in rounds of up to ten services, and group synonymous variations of the same need onto one page and cut high volume searches that are not what the business sells and never clone a page per variation.
 
 - Build the architecture by topic and intent with one pillar page and satellite pages and internal links and no two pages competing for the same intent.
+- Map the whole subject before writing and include the branches almost nobody searches and do not filter the map by search volume or difficulty and put internal links inside the text with at most about fifteen per page and start with topical authority because the other pillars depend on it.
 
 - Give every page one unique title and one H1 and a clear H2 and H3 hierarchy that tells a story.
 

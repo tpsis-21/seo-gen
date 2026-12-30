@@ -37,6 +37,7 @@ Use nesta ordem. Nada disso garante primeira posição — mas sem isso, você n
 - [ ] **Obrigatório.** Casa oficial definida: um endereço canônico para onde todos os perfis apontam.
 - [ ] **Obrigatório.** Intenção mapeada antes do texto: autocomplete, People Also Ask, AnswerThePublic, Trends e Keyword Gap do concorrente.
 - [ ] Mapa busca → página montado antes da arquitetura (ex.: Planejador de palavras-chave, serviços em rodadas de até 10): uma página por necessidade, variações sinônimas agrupadas na mesma página, busca volumosa fora da oferta cortada.
+- [ ] Mapa completo do assunto montado antes de escrever (autoridade tópica primeiro): tema e todos os galhos, inclusive os sem volume; links internos dentro do texto, no máximo ~15 por página.
 - [ ] **Obrigatório.** Arquitetura por tema e intenção: pilar + satélites + links internos (silos), sem canibalização.
 - [ ] **Obrigatório.** Uma página por intenção; cada pergunta diferente que merece resposta própria vira página ou seção citável.
 - [ ] Nome, endereço e telefone idênticos aos do Perfil da Empresa, em todos os lugares.
@@ -121,6 +122,7 @@ Comece pelo diagnóstico, não pelo conteúdo. A maioria dos sites não tem prob
 ### B1. Diagnóstico (não pule)
 
 - [ ] Search Console: estatísticas de rastreamento, relatório de Páginas, Desempenho.
+- [ ] Search Console > Ações manuais conferido: verde = sem punição manual; queda por atualização (core/spam) não aparece ali — não confundir as duas naturezas de queda.
 - [ ] Relatório de indexação classificado em 3 grupos: bloqueio (robots/noindex/401/403), canonical confuso, qualidade/disponibilidade.
 - [ ] Páginas “Rastreada, mas não indexada” exportadas (até 1.000 URLs) e categorizadas — RSS, paginação, UTM, duplicata, caminho malformado, página real — separando “erro meu, vale corrigir” de “o Google está certo, ignore”, com padrões gerados por máquina (ex.: mesmo título republicado por robô de IA) investigados; decisão por página: manter, melhorar, consolidar ou remover.
 - [ ] Striking distance: páginas nas posições 4–15 (ou 11–20) com impressão alta e CTR baixo, listadas por prioridade.

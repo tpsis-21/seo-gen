@@ -34,6 +34,8 @@ Fonte: https://www.instagram.com/p/DdbVeiRHBZo/
 - **SEO:** você aparece no resultado?
 - **AEO:** o Google responde com o que você escreveu?
 - **GEO:** você é citado dentro da resposta da IA?
+- **AIO:** a IA já conhece o seu business antes de responder?
+- **SXO:** quem clica no site vira cliente? (post de 27/12/2026, https://www.instagram.com/p/Dhc6drbHQ7n/)
 
 Quem trata como coisas separadas fica bom em uma e invisível nas outras. A estratégia que funciona vive na interseção dos três, sustentada em 4 camadas: núcleo (as máquinas encontram você?), intenção (seu conteúdo responde o que o público realmente busca?), posição (você aparece nos recortes certos da resposta?) e entidade (o mundo está falando de você?).
 
